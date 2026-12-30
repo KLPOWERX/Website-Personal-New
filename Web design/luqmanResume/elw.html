@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lelaki Berwibawa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="with-nav wide">
+
+    <div class="navbar">
+        <div class="dropdown">
+            <button type="button" id="menu-btn" class="nav-btn" onclick="toggleMenu()">Menu &#9662;</button>
+            <div id="menu" class="dropdown-content">
+                <a href="New1.html">Resume</a>
+                <a href="olw.html">More About Me</a>
+                <a href="elw.html">Lelaki Berwibawa</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div id="clock-date" class="clock-date"></div>
+            <div id="clock" class="clock"></div>
+            <button type="button" id="theme-btn" class="theme-btn nav-btn" onclick="toggleTheme()">Dark</button>
+        </div>
+		
+		
+    </div>
+
+    <h1>Lelaki berwibawa</h1>
+
+    <button type="button" onclick="goToResume()">Resume</button>
+
+    <p class="hero-text">SAYA ADALAH BUDAK BAIK MALAHAN PADU WALHAL EFISYEN SERTA ROBUST, AGAS DAN RAMAS</p>
+
+    <script>
+        // ===== Butang resume =====
+        function goToResume() {
+            window.location.href = "New1.html";
+        }
+
+        // ===== Menu dropdown =====
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("show");
+        }
+
+        window.onclick = function (e) {
+            if (!e.target.matches("#menu-btn")) {
+                document.getElementById("menu").classList.remove("show");
+            }
+        };
+
+        // ===== Jam live =====
+        function updateClock() {
+            var now = new Date();
+            document.getElementById("clock").textContent =
+                now.toLocaleTimeString("en-GB");
+            document.getElementById("clock-date").textContent =
+                now.toLocaleDateString("ms-MY", {
+                    weekday: "short",
+                    day: "numeric",
+                    month: "short",
+                    year: "numeric"
+                });
+        }
+        updateClock();
+        setInterval(updateClock, 1000);
+
+        // ===== Dark mode =====
+        function applyTheme(mode) {
+            var btn = document.getElementById("theme-btn");
+            if (mode === "dark") {
+                document.body.classList.add("dark");
+                btn.textContent = "\u2600\uFE0F Light";
+            } else {
+                document.body.classList.remove("dark");
+                btn.textContent = "\uD83C\uDF19 Dark";
+            }
+        }
+
+        function toggleTheme() {
+            var mode = document.body.classList.contains("dark") ? "light" : "dark";
+            applyTheme(mode);
+            try {
+                localStorage.setItem("theme", mode);
+            } catch (err) {}
+        }
+
+        var savedTheme = "light";
+        try {
+            savedTheme = localStorage.getItem("theme") || "light";
+        } catch (err) {}
+        applyTheme(savedTheme);
+    </script>
+</body>
+</html>

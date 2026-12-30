@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Ring - Boss Battle Mini Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Standardized 3-Zone Top Navigation Bar with Dropdowns -->
+  <header class="std-navbar">
+    <div class="std-nav-left">
+      <a href="index.html" class="std-brand">MY BIODATA</a>
+      <nav class="std-nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <div class="std-dropdown">
+          <a href="boy.html" class="std-drop-trigger">Cosmic Guys <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="boy.html" class="std-drop-header">
+                <span>Cosmic Guys</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="index.html#details" class="std-drop-item"><span class="std-drop-icon">01</span><span>Syahmi (Web Lead)</span></a>
+            <a href="RayyanResume/rayyanResume.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Rayyan (Strategist)</span></a>
+            <a href="luqmanResume/New1.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Luqman (Egoist)</span></a>
+            <a href="boy.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Alif 'Imran (Selective)</span></a>
+            <a href="muaz.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Muaz</span></a>
+            <a href="taib.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Taib</span></a>
+            <a href="kyle.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Zahin (Kyle)</span></a>
+              </div>
+              <a href="boy.html" class="std-drop-footer">View All 7 Members of The Cosmic Guys</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="girl.html" class="std-drop-trigger">Swagilicious <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="girl.html" class="std-drop-header">
+                <span>Swagilicious</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="girl.html#member1" class="std-drop-item"><span class="std-drop-icon">01</span><span>Fira (Talker)</span></a>
+            <a href="girl.html#member2" class="std-drop-item"><span class="std-drop-icon">02</span><span>Sarveena (Power Girl)</span></a>
+            <a href="girl.html#member3" class="std-drop-item"><span class="std-drop-icon">03</span><span>Mellyza (Media)</span></a>
+            <a href="girl.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Aliah (Sub Web Lead)</span></a>
+              </div>
+              <a href="girl.html" class="std-drop-footer">Meet the Swagilicious Crew</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="assignment.html" class="std-drop-trigger">Assignments <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="assignment.html" class="std-drop-header">
+                <span>Assignments</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="assignment.html" class="std-drop-item"><span class="std-drop-icon">ALL</span><span>All Assignments</span></a>
+            <a href="assignment.html?filter=web" class="std-drop-item"><span class="std-drop-icon">WEB</span><span>DFT3013 &middot; Web Design</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">C++</span><span>DFC1023 &middot; Programming</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">SQL</span><span>DFC2043 &middot; Database Systems</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">OS</span><span>DFC2013 &middot; Operating Systems</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">MTH</span><span>DBM2023 &middot; Discrete Math</span></a>
+            <a href="index.html" class="std-drop-item"><span class="std-drop-icon">P01</span><span>Personal Biodata Portfolio</span></a>
+            <a href="https://klpowerx.github.io/myFirstPagee/" class="std-drop-item" target="_blank" rel="noopener noreferrer"><span class="std-drop-icon">EXT</span><span>My First Web Page (GitHub)</span></a>
+              </div>
+              <a href="assignment.html" class="std-drop-footer">View All Coursework &amp; Lab Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="arcade.html" class="std-drop-trigger std-active">Arcade <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="arcade.html" class="std-drop-header">
+                <span>Arcade</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="mario.html" class="std-drop-item"><span class="std-drop-icon">01</span><span>Super Cosmic Runner</span></a>
+            <a href="game.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Cosmic Orb Catcher</span></a>
+            <a href="elden.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Elden Cosmic: Boss Duel</span></a>
+            <a href="surfers.html" class="std-drop-item"><span class="std-drop-icon">04</span><span>Cosmic Surfers</span></a>
+            <a href="volleyball.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Cosmic Spike: Volleyball</span></a>
+            <a href="stardew.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Cosmic Valley: Farm Sim</span></a>
+            <a href="hellokitty.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Cosmic Kitty Cafe</span></a>
+            <a href="tangkap-buah/index.html" class="std-drop-item"><span class="std-drop-icon">08</span><span>Tangkap Buah</span></a>
+            <a href="snake.html" class="std-drop-item"><span class="std-drop-icon">09</span><span>Cosmic Snake</span></a>
+            <a href="memory.html" class="std-drop-item"><span class="std-drop-icon">10</span><span>Cosmic Memory</span></a>
+              </div>
+              <a href="arcade.html" class="std-drop-footer">Open Full Arcade Hub &amp; High Scores</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="std-nav-right">
+      <span id="live-clock" class="std-clock" aria-live="off"></span>
+      <button type="button" class="std-menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      <button id="theme-btn" class="std-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+  <nav class="std-mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <details class="std-mob-group">
+      <summary>Cosmic Guys</summary>
+      <div class="std-mob-sub">
+        <a href="index.html#details">Syahmi (Web Lead)</a>
+        <a href="RayyanResume/rayyanResume.html">Rayyan (Strategist)</a>
+        <a href="luqmanResume/New1.html">Luqman (Egoist)</a>
+        <a href="boy.html#member4">Alif 'Imran (Selective)</a>
+        <a href="muaz.html">Muaz</a>
+        <a href="taib.html">Taib</a>
+        <a href="kyle.html">Zahin (Kyle)</a>
+        <a href="boy.html"><strong>All Cosmic Guys</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Swagilicious</summary>
+      <div class="std-mob-sub">
+        <a href="girl.html#member1">Fira (Talker)</a>
+        <a href="girl.html#member2">Sarveena (Power Girl)</a>
+        <a href="girl.html#member3">Mellyza (Media)</a>
+        <a href="girl.html#member4">Aliah (Sub Web Lead)</a>
+        <a href="girl.html"><strong>All Swagilicious</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Assignments</summary>
+      <div class="std-mob-sub">
+        <a href="assignment.html">All Assignments</a>
+        <a href="assignment.html?filter=web">DFT3013 &middot; Web Design</a>
+        <a href="assignment.html?filter=programming">DFC1023 &middot; Programming</a>
+        <a href="assignment.html?filter=database">DFC2043 &middot; Database Systems</a>
+        <a href="assignment.html?filter=database">DFC2013 &middot; Operating Systems</a>
+        <a href="assignment.html?filter=programming">DBM2023 &middot; Discrete Math</a>
+        <a href="index.html">Personal Biodata Portfolio</a>
+        <a href="https://klpowerx.github.io/myFirstPagee/" target="_blank" rel="noopener noreferrer">My First Web Page (GitHub)</a>
+        <a href="assignment.html"><strong>All Assignments</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Arcade</summary>
+      <div class="std-mob-sub">
+        <a href="mario.html">Super Cosmic Runner</a>
+        <a href="game.html">Cosmic Orb Catcher</a>
+        <a href="elden.html">Elden Cosmic: Boss Duel</a>
+        <a href="surfers.html">Cosmic Surfers</a>
+        <a href="volleyball.html">Cosmic Spike: Volleyball</a>
+        <a href="stardew.html">Cosmic Valley: Farm Sim</a>
+        <a href="hellokitty.html">Cosmic Kitty Cafe</a>
+        <a href="tangkap-buah/index.html">Tangkap Buah</a>
+        <a href="snake.html">Cosmic Snake</a>
+        <a href="memory.html">Cosmic Memory</a>
+        <a href="arcade.html"><strong>Open Arcade Hub</strong></a>
+      </div>
+    </details>
+  </nav>
+  <div class="std-progress-line" aria-hidden="true"></div>
+
+  <!-- Main Boss Battle Container -->
+  <main class="container">
+    
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" style="justify-content: center; margin-bottom: 12px;">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="arcade.html">Cosmic Arcade</a>
+        <span class="sep">&rsaquo;</span>
+        <span>Elden Cosmic</span>
+      </nav>
+      <h1 class="subpage-title" style="text-align: center;">ELDEN COSMIC: BOSS DUEL</h1>
+      <p class="subpage-desc" style="text-align: center; margin: 0 auto 24px;">
+        <strong>A / D</strong> or <strong>&larr; / &rarr;</strong> Move &bull; <strong>J / Z</strong> Light Attack &bull; <strong>K / X / Shift</strong> Dodge Roll &bull; <strong>R / H</strong> Drink Flask
+      </p>
+    </div>
+
+    <!-- Souls-Like Status Bar -->
+    <div class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">CRIMSON FLASKS</span>
+        <span id="flasks-val" class="score-num">3</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">BOSSES FELLED</span>
+        <span id="wins-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">BEST TIME</span>
+        <span id="besttime-val" class="score-num">--</span>
+      </div>
+    </div>
+
+    <!-- Boss Battle Canvas Arena -->
+    <div class="game-arena">
+      <canvas id="eldenCanvas" width="840" height="450" style="cursor: default;"></canvas>
+
+      <!-- Fog Gate / Victory / You Died Overlay -->
+      <div id="game-overlay" class="game-overlay">
+        <h2 id="overlay-title" style="letter-spacing: 3px; color: #fbbf24;">TRAVERSE THE FOG GATE</h2>
+        <p id="overlay-msg">Face Margit, The Cosmic Omen. Watch his wind-up telegraph and dodge roll through his blade!</p>
+        <button id="start-btn" class="action-btn start-game-btn">Enter Boss Arena</button>
+      </div>
+    </div>
+
+    <!-- Souls Controls Legend -->
+    <div class="game-legend">
+      <div class="legend-item"><span class="dot red"></span> <strong>J / Z</strong>: Light Slash (-18 Stamina)</div>
+      <div class="legend-item"><span class="dot green"></span> <strong>Shift / K</strong>: Dodge Roll (Invincible)</div>
+      <div class="legend-item"><span class="dot gold"></span> <strong>R / H</strong>: Heal +45 HP</div>
+    </div>
+
+  </main>
+
+    <!-- Standardized Footer -->
+  <footer class="std-footer">
+    <div class="std-footer-inner">
+      <div class="std-footer-brand">
+        <strong>MY BIODATA</strong>
+        <p>Muhammad Syahmi Hakimi &middot; Politeknik METrO Kuala Lumpur</p>
+      </div>
+      <div class="std-footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">Cosmic Guys</a>
+        <a href="girl.html">Swagilicious</a>
+        <a href="assignment.html">Assignments</a>
+        <a href="arcade.html">Arcade</a>
+        <a href="#" class="std-back-top">&uarr; Top</a>
+      </div>
+    </div>
+    <div class="std-footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+  <div id="theme-toast" class="theme-toast" role="status" aria-live="polite"></div>
+
+  <!-- Combined JavaScript (Theme, Clock & Souls-Like Boss Engine) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.getElementById('theme-btn');
+      const liveClock = document.getElementById('live-clock');
+      const themeToast = document.getElementById('theme-toast');
+      let toastTimer;
+
+      // 1. Load Saved Theme
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+        if (themeBtn) themeBtn.textContent = 'Light Mode';
+      }
+
+      // 2. Dark Mode Toggle + Pop-Up Notification
+      if (themeBtn) {
+        /* theme toggle handled by /fun.js */
+      }
+
+      // 3. Live Date & Clock
+      function updateClock() {
+        if (!liveClock) return;
+        const now = new Date();
+        const dateString = now.toLocaleDateString('en-MY', {
+          weekday: 'short',
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+        const timeString = now.toLocaleTimeString('en-MY', {
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+        liveClock.textContent = `${dateString} • ${timeString}`;
+      }
+      
+      /* clock handled by /fun.js */
+
+      // 4. Fade-In Header Text
+      const fadeElements = document.querySelectorAll('.fade-text');
+      setTimeout(() => {
+        fadeElements.forEach((el) => el.classList.add('visible'));
+      }, 100);
+
+      // ==========================================
+      // 5. ELDEN COSMIC: SOULS-LIKE BOSS ENGINE
+      // ==========================================
+      const canvas = document.getElementById('eldenCanvas');
+      const ctx = canvas.getContext('2d');
+      const startBtn = document.getElementById('start-btn');
+      const overlay = document.getElementById('game-overlay');
+      const overlayTitle = document.getElementById('overlay-title');
+      const overlayMsg = document.getElementById('overlay-msg');
+      const flasksEl = document.getElementById('flasks-val');
+      const winsEl = document.getElementById('wins-val');
+      const bestTimeEl = document.getElementById('besttime-val');
+
+      let wins = Number(localStorage.getItem('eldenWins')) || 0;
+      let bestTime = localStorage.getItem('eldenBestTime') || '--';
+      winsEl.textContent = wins;
+      bestTimeEl.textContent = bestTime === '--' ? '--' : `${bestTime}s`;
+
+      let isPlaying = false;
+      let animationId;
+      let startTime = 0;
+      let screenShake = 0;
+      let particles = [];
+      let projectiles = [];
+      let floatingTexts = [];
+
+      const groundY = 385;
+      const gravity = 0.7;
+
+      // Tarnished Player State
+      const player = {
+        x: 160,
+        y: groundY - 54,
+        width: 34,
+        height: 54,
+        vx: 0,
+        vy: 0,
+        speed: 4.5,
+        hp: 100,
+        maxHp: 100,
+        stamina: 100,
+        maxStamina: 100,
+        flasks: 3,
+        facing: 'right',
+        grounded: true,
+        rollTimer: 0,
+        rollCooldown: 0,
+        attackTimer: 0,
+        attackCooldown: 0,
+        hitRegistered: false,
+        hurtTimer: 0,
+        healEffect: 0
+      };
+
+      // Boss State (Margit, The Cosmic Omen)
+      const boss = {
+        x: 610,
+        y: groundY - 96,
+        width: 58,
+        height: 96,
+        vx: 0,
+        hp: 450,
+        maxHp: 450,
+        facing: 'left',
+        state: 'idle', // idle, chase, windup, slash, slam, recover
+        stateTimer: 40,
+        phase2: false,
+        hitPlayerThisSwing: false
+      };
+
+      const keys = { left: false, right: false };
+
+      function resetFight() {
+        player.x = 160;
+        player.y = groundY - player.height;
+        player.vx = 0;
+        player.vy = 0;
+        player.hp = 100;
+        player.stamina = 100;
+        player.flasks = 3;
+        player.facing = 'right';
+        player.grounded = true;
+        player.rollTimer = 0;
+        player.rollCooldown = 0;
+        player.attackTimer = 0;
+        player.attackCooldown = 0;
+        player.hurtTimer = 0;
+        player.healEffect = 0;
+
+        boss.x = 610;
+        boss.y = groundY - boss.height;
+        boss.vx = 0;
+        boss.hp = 450;
+        boss.facing = 'left';
+        boss.state = 'chase';
+        boss.stateTimer = 50;
+        boss.phase2 = false;
+        boss.hitPlayerThisSwing = false;
+
+        particles = [];
+        projectiles = [];
+        floatingTexts = [];
+        flasksEl.textContent = player.flasks;
+        startTime = Date.now();
+      }
+
+      // Keyboard Actions
+      document.addEventListener('keydown', (e) => {
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(e.key) && isPlaying) {
+          e.preventDefault();
+        }
+        if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') keys.left = true;
+        if (e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight') keys.right = true;
+
+        if (!isPlaying) return;
+
+        // Jump (W / Up / Space)
+        if ((e.key === 'w' || e.key === 'W' || e.key === 'ArrowUp' || e.key === ' ') && player.grounded && player.rollTimer === 0) {
+          if (player.stamina >= 10) {
+            player.vy = -12.5;
+            player.grounded = false;
+            player.stamina -= 10;
+          }
+        }
+
+        // Light Slash Attack (J / Z)
+        if ((e.key === 'j' || e.key === 'J' || e.key === 'z' || e.key === 'Z') && player.attackCooldown === 0 && player.rollTimer === 0) {
+          if (player.stamina >= 18) {
+            player.stamina -= 18;
+            player.attackTimer = 14;
+            player.attackCooldown = 24;
+            player.hitRegistered = false;
+          }
+        }
+
+        // Dodge Roll with Invincibility Frames (Shift / K / X)
+        if ((e.key === 'Shift' || e.key === 'k' || e.key === 'K' || e.key === 'x' || e.key === 'X') && player.rollCooldown === 0) {
+          if (player.stamina >= 22) {
+            player.stamina -= 22;
+            player.rollTimer = 18;
+            player.rollCooldown = 30;
+            const dir = keys.left ? -1 : keys.right ? 1 : (player.facing === 'right' ? 1 : -1);
+            player.vx = dir * 9.5;
+            spawnSparks(player.x + player.width / 2, player.y + player.height, '#34d399', 8);
+          }
+        }
+
+        // Drink Crimson Flask (R / H)
+        if ((e.key === 'r' || e.key === 'R' || e.key === 'h' || e.key === 'H') && player.flasks > 0 && player.hp < player.maxHp) {
+          player.flasks--;
+          flasksEl.textContent = player.flasks;
+          const healAmt = 45;
+          player.hp = Math.min(player.maxHp, player.hp + healAmt);
+          player.healEffect = 25;
+          addFloatingText(`+${healAmt} HP`, player.x, player.y - 12, '#34d399');
+          spawnSparks(player.x + player.width / 2, player.y + 25, '#fbbf24', 14);
+        }
+      });
+
+      document.addEventListener('keyup', (e) => {
+        if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') keys.left = false;
+        if (e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight') keys.right = false;
+      });
+
+      function spawnSparks(x, y, color, count = 10) {
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            x,
+            y,
+            vx: (Math.random() - 0.5) * 7,
+            vy: (Math.random() - 0.8) * 6,
+            size: Math.random() * 4 + 2,
+            color,
+            life: 25 + Math.random() * 15
+          });
+        }
+      }
+
+      function addFloatingText(text, x, y, color) {
+        floatingTexts.push({ text, x, y, color, life: 40 });
+      }
+
+      function rectOverlap(a, b) {
+        return a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
+      }
+
+      function damagePlayer(amount) {
+        // Invincible during Dodge Roll or brief hurt recovery!
+        if (player.rollTimer > 0 || player.hurtTimer > 0) return;
+        player.hp = Math.max(0, player.hp - amount);
+        player.hurtTimer = 35;
+        screenShake = 10;
+        spawnSparks(player.x + player.width / 2, player.y + 25, '#ef4444', 16);
+        addFloatingText(`-${amount}`, player.x, player.y - 10, '#ef4444');
+
+        if (player.hp <= 0) {
+          endBattle(false);
+        }
+      }
+
+      function endBattle(victory) {
+        isPlaying = false;
+        cancelAnimationFrame(animationId);
+
+        if (victory) {
+          wins++;
+          localStorage.setItem('eldenWins', wins);
+          winsEl.textContent = wins;
+
+          const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
+          if (bestTime === '--' || Number(elapsed) < Number(bestTime)) {
+            bestTime = elapsed;
+            localStorage.setItem('eldenBestTime', bestTime);
+            bestTimeEl.textContent = `${bestTime}s`;
+          }
+
+          overlayTitle.textContent = 'GREAT ENEMY FELLED';
+          overlayTitle.style.color = '#fbbf24';
+          overlayMsg.textContent = `Margit, The Cosmic Omen defeated in ${elapsed}s!`;
+          startBtn.textContent = 'Challenge Again';
+        } else {
+          overlayTitle.textContent = 'YOU DIED';
+          overlayTitle.style.color = '#ef4444';
+          overlayMsg.textContent = 'Rise again, Tarnished. Time your dodge rolls through his golden blade!';
+          startBtn.textContent = 'Try Again';
+        }
+
+        overlay.classList.remove('hidden');
+      }
+
+      function update() {
+        if (!isPlaying) return;
+
+        if (screenShake > 0) screenShake--;
+        if (player.hurtTimer > 0) player.hurtTimer--;
+        if (player.healEffect > 0) player.healEffect--;
+        if (player.rollCooldown > 0) player.rollCooldown--;
+        if (player.attackCooldown > 0) player.attackCooldown--;
+
+        // Regenerate Stamina when not rolling or attacking
+        if (player.rollTimer === 0 && player.attackTimer === 0 && player.stamina < player.maxStamina) {
+          player.stamina = Math.min(player.maxStamina, player.stamina + 0.55);
+        }
+
+        // Player Movement
+        if (player.rollTimer > 0) {
+          player.rollTimer--;
+          player.x += player.vx;
+        } else {
+          if (keys.left) {
+            player.vx = -player.speed;
+            player.facing = 'left';
+          } else if (keys.right) {
+            player.vx = player.speed;
+            player.facing = 'right';
+          } else {
+            player.vx = 0;
+          }
+          player.x += player.vx;
+        }
+
+        // Keep player inside arena walls
+        if (player.x < 20) player.x = 20;
+        if (player.x + player.width > canvas.width - 20) player.x = canvas.width - 20 - player.width;
+
+        // Player Gravity
+        player.vy += gravity;
+        player.y += player.vy;
+        if (player.y + player.height >= groundY) {
+          player.y = groundY - player.height;
+          player.vy = 0;
+          player.grounded = true;
+        }
+
+        // Player Sword Slash Hitbox Check
+        if (player.attackTimer > 0) {
+          player.attackTimer--;
+          if (!player.hitRegistered && player.attackTimer >= 4 && player.attackTimer <= 11) {
+            const swordBox = {
+              x: player.facing === 'right' ? player.x + player.width : player.x - 58,
+              y: player.y + 8,
+              width: 58,
+              height: 36
+            };
+            if (rectOverlap(swordBox, boss)) {
+              player.hitRegistered = true;
+              const dmg = 34;
+              boss.hp = Math.max(0, boss.hp - dmg);
+              screenShake = 5;
+              spawnSparks(boss.x + boss.width / 2, boss.y + 45, '#fbbf24', 14);
+              addFloatingText(`-${dmg}`, boss.x + 15, boss.y - 10, '#fbbf24');
+
+              // Trigger Phase 2 at 50% HP
+              if (!boss.phase2 && boss.hp <= boss.maxHp * 0.5) {
+                boss.phase2 = true;
+                screenShake = 14;
+                spawnSparks(boss.x + boss.width / 2, boss.y + 48, '#f59e0b', 30);
+                addFloatingText('PHASE 2: COSMIC FURY!', boss.x - 40, boss.y - 30, '#f59e0b');
+              }
+
+              if (boss.hp <= 0) {
+                endBattle(true);
+                return;
+              }
+            }
+          }
+        }
+
+        // ==========================================
+        // BOSS AI STATE MACHINE
+        // ==========================================
+        const distToPlayer = (player.x + player.width / 2) - (boss.x + boss.width / 2);
+        boss.stateTimer--;
+
+        if (boss.state === 'chase') {
+          boss.facing = distToPlayer < 0 ? 'left' : 'right';
+          const moveSpeed = boss.phase2 ? 3.2 : 2.3;
+          boss.x += boss.facing === 'left' ? -moveSpeed : moveSpeed;
+
+          // Close enough to swing sword
+          if (Math.abs(distToPlayer) < 115) {
+            boss.state = 'windup';
+            boss.stateTimer = boss.phase2 ? 24 : 32; // Telegraph warning before strike!
+            boss.hitPlayerThisSwing = false;
+          } else if (boss.stateTimer <= 0 && boss.phase2) {
+            // Phase 2 ranged golden dagger throw
+            boss.state = 'windup_ranged';
+            boss.stateTimer = 26;
+          }
+        } else if (boss.state === 'windup') {
+          // Boss raises glowing golden blade (telegraph!)
+          if (boss.stateTimer <= 0) {
+            boss.state = 'slash';
+            boss.stateTimer = 14;
+            boss.vx = boss.facing === 'left' ? -7 : 7;
+          }
+        } else if (boss.state === 'slash') {
+          boss.x += boss.vx;
+          boss.vx *= 0.85;
+
+          // Boss Sword Hitbox
+          const bossBlade = {
+            x: boss.facing === 'left' ? boss.x - 75 : boss.x + boss.width,
+            y: boss.y + 20,
+            width: 75,
+            height: 65
+          };
+
+          if (!boss.hitPlayerThisSwing && rectOverlap(bossBlade, player)) {
+            boss.hitPlayerThisSwing = true;
+            damagePlayer(boss.phase2 ? 32 : 24);
+          }
+
+          if (boss.stateTimer <= 0) {
+            boss.state = 'recover';
+            boss.stateTimer = boss.phase2 ? 22 : 34; // Punish window for player!
+          }
+        } else if (boss.state === 'windup_ranged') {
+          if (boss.stateTimer <= 0) {
+            const dir = boss.facing === 'left' ? -1 : 1;
+            projectiles.push({
+              x: boss.facing === 'left' ? boss.x - 10 : boss.x + boss.width + 10,
+              y: boss.y + 45,
+              vx: dir * 7.5,
+              radius: 10
+            });
+            boss.state = 'recover';
+            boss.stateTimer = 28;
+          }
+        } else if (boss.state === 'recover') {
+          if (boss.stateTimer <= 0) {
+            boss.state = 'chase';
+            boss.stateTimer = 70;
+          }
+        }
+
+        // Keep Boss in Arena
+        if (boss.x < 30) boss.x = 30;
+        if (boss.x + boss.width > canvas.width - 30) boss.x = canvas.width - 30 - boss.width;
+
+        // Update Boss Golden Projectiles
+        for (let i = projectiles.length - 1; i >= 0; i--) {
+          const p = projectiles[i];
+          p.x += p.vx;
+          const pBox = { x: p.x - p.radius, y: p.y - p.radius, width: p.radius * 2, height: p.radius * 2 };
+          if (rectOverlap(pBox, player)) {
+            damagePlayer(20);
+            projectiles.splice(i, 1);
+            continue;
+          }
+          if (p.x < 0 || p.x > canvas.width) projectiles.splice(i, 1);
+        }
+
+        // Update Sparks & Floating Damage Numbers
+        for (let i = particles.length - 1; i >= 0; i--) {
+          particles[i].x += particles[i].vx;
+          particles[i].y += particles[i].vy;
+          particles[i].vy += 0.25;
+          particles[i].life--;
+          if (particles[i].life <= 0) particles.splice(i, 1);
+        }
+
+        for (let i = floatingTexts.length - 1; i >= 0; i--) {
+          floatingTexts[i].y -= 0.9;
+          floatingTexts[i].life--;
+          if (floatingTexts[i].life <= 0) floatingTexts.splice(i, 1);
+        }
+
+        draw();
+        animationId = requestAnimationFrame(update);
+      }
+
+      function draw() {
+        ctx.save();
+        if (screenShake > 0) {
+          ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
+        }
+
+        // Atmospheric Erdtree / Cosmic Night Sky
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, groundY);
+        skyGrad.addColorStop(0, '#090d16');
+        skyGrad.addColorStop(1, '#1e293b');
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Glowing Golden Erdtree Silhouette in Background
+        ctx.fillStyle = boss.phase2 ? 'rgba(245, 158, 11, 0.16)' : 'rgba(251, 191, 36, 0.10)';
+        ctx.beginPath();
+        ctx.arc(canvas.width / 2, 160, 140, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Stone Arena Floor
+        ctx.fillStyle = '#1e293b';
+        ctx.fillRect(0, groundY, canvas.width, canvas.height - groundY);
+        ctx.fillStyle = '#009c49';
+        ctx.fillRect(0, groundY, canvas.width, 4);
+
+        // Draw Player (Tarnished Knight)
+        ctx.save();
+        if (player.rollTimer > 0) {
+          ctx.globalAlpha = 0.55; // Visual feedback for i-frame dodge roll
+        }
+        // Cape & Armor
+        ctx.fillStyle = player.hurtTimer % 4 > 1 ? '#ffffff' : '#334155';
+        ctx.beginPath();
+        ctx.roundRect(player.x, player.y + 12, player.width, player.height - 12, 6);
+        ctx.fill();
+
+        // Helmet & Visor
+        ctx.fillStyle = '#94a3b8';
+        ctx.fillRect(player.x + 5, player.y, player.width - 10, 15);
+        ctx.fillStyle = '#009c49';
+        const visorX = player.facing === 'right' ? player.x + 18 : player.x + 6;
+        ctx.fillRect(visorX, player.y + 5, 10, 4);
+
+        // Heal Aura
+        if (player.healEffect > 0) {
+          ctx.strokeStyle = '#fbbf24';
+          ctx.lineWidth = 3;
+          ctx.strokeRect(player.x - 4, player.y - 4, player.width + 8, player.height + 8);
+        }
+
+        // Player Sword Slash Arc
+        if (player.attackTimer > 0) {
+          ctx.fillStyle = 'rgba(52, 211, 153, 0.75)';
+          const slashX = player.facing === 'right' ? player.x + player.width : player.x - 58;
+          ctx.beginPath();
+          ctx.roundRect(slashX, player.y + 10, 58, 32, 10);
+          ctx.fill();
+        }
+        ctx.restore();
+
+        // Draw Boss (Margit, The Cosmic Omen)
+        ctx.fillStyle = boss.phase2 ? '#451a03' : '#1e1b4b';
+        ctx.beginPath();
+        ctx.roundRect(boss.x, boss.y + 18, boss.width, boss.height - 18, 10);
+        ctx.fill();
+
+        // Boss Crown / Horns
+        ctx.fillStyle = '#fbbf24';
+        ctx.fillRect(boss.x + 10, boss.y, boss.width - 20, 20);
+        ctx.fillStyle = '#ef4444';
+        const bossEyeX = boss.facing === 'left' ? boss.x + 14 : boss.x + 36;
+        ctx.fillRect(bossEyeX, boss.y + 8, 8, 5);
+
+        // Boss Glowing Golden Greatsword
+        if (boss.state === 'windup') {
+          // Raised overhead warning glow!
+          ctx.fillStyle = '#fbbf24';
+          ctx.shadowColor = '#fbbf24';
+          ctx.shadowBlur = 18;
+          ctx.fillRect(boss.x + boss.width / 2 - 5, boss.y - 55, 10, 60);
+          ctx.shadowBlur = 0;
+        } else if (boss.state === 'slash') {
+          // Sweeping horizontal golden blade
+          ctx.fillStyle = '#f59e0b';
+          ctx.shadowColor = '#f59e0b';
+          ctx.shadowBlur = 20;
+          const bladeX = boss.facing === 'left' ? boss.x - 75 : boss.x + boss.width;
+          ctx.fillRect(bladeX, boss.y + 30, 75, 48);
+          ctx.shadowBlur = 0;
+        }
+
+        // Draw Golden Projectiles
+        projectiles.forEach((p) => {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = '#fbbf24';
+          ctx.shadowColor = '#fbbf24';
+          ctx.shadowBlur = 12;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        });
+
+        // Draw Sparks & Floating Damage Numbers
+        particles.forEach((pt) => {
+          ctx.fillStyle = pt.color;
+          ctx.fillRect(pt.x, pt.y, pt.size, pt.size);
+        });
+
+        floatingTexts.forEach((ft) => {
+          ctx.fillStyle = ft.color;
+          ctx.font = 'bold 16px Segoe UI';
+          ctx.fillText(ft.text, ft.x, ft.y);
+        });
+
+        // ==========================================
+        // SOULS-LIKE HUD (TOP-LEFT PLAYER BARS & BOTTOM BOSS BAR)
+        // ==========================================
+        // Player HP Bar (Crimson Red)
+        ctx.fillStyle = 'rgba(0,0,0,0.6)';
+        ctx.fillRect(24, 20, 210, 14);
+        ctx.fillStyle = '#dc2626';
+        ctx.fillRect(26, 22, 206 * (player.hp / player.maxHp), 10);
+
+        // Player Stamina Bar (Erdtree Green)
+        ctx.fillStyle = 'rgba(0,0,0,0.6)';
+        ctx.fillRect(24, 38, 175, 11);
+        ctx.fillStyle = '#009c49';
+        ctx.fillRect(26, 40, 171 * (player.stamina / player.maxStamina), 7);
+
+        // Bottom Boss Health Bar ("Margit, The Cosmic Omen")
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '600 14px Georgia, serif';
+        ctx.textAlign = 'left';
+        ctx.fillText('Margit, The Cosmic Omen', 110, groundY + 26);
+
+        ctx.fillStyle = 'rgba(0,0,0,0.75)';
+        ctx.fillRect(110, groundY + 32, canvas.width - 220, 14);
+        ctx.fillStyle = '#b91c1c';
+        ctx.fillRect(112, groundY + 34, (canvas.width - 224) * (boss.hp / boss.maxHp), 10);
+
+        ctx.restore();
+      }
+
+      function startGame() {
+        resetFight();
+        overlay.classList.add('hidden');
+        isPlaying = true;
+        update();
+      }
+
+      startBtn.addEventListener('click', startGame);
+    });
+  </script>
+
+  <script src="fun.js"></script>
+</body>
+</html>

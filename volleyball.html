@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Spike - Volleyball Mini Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Standardized 3-Zone Top Navigation Bar with Dropdowns -->
+  <header class="std-navbar">
+    <div class="std-nav-left">
+      <a href="index.html" class="std-brand">MY BIODATA</a>
+      <nav class="std-nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <div class="std-dropdown">
+          <a href="boy.html" class="std-drop-trigger">Cosmic Guys <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="boy.html" class="std-drop-header">
+                <span>Cosmic Guys</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="index.html#details" class="std-drop-item"><span class="std-drop-icon">01</span><span>Syahmi (Web Lead)</span></a>
+            <a href="RayyanResume/rayyanResume.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Rayyan (Strategist)</span></a>
+            <a href="luqmanResume/New1.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Luqman (Egoist)</span></a>
+            <a href="boy.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Alif 'Imran (Selective)</span></a>
+            <a href="muaz.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Muaz</span></a>
+            <a href="taib.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Taib</span></a>
+            <a href="kyle.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Zahin (Kyle)</span></a>
+              </div>
+              <a href="boy.html" class="std-drop-footer">View All 7 Members of The Cosmic Guys</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="girl.html" class="std-drop-trigger">Swagilicious <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="girl.html" class="std-drop-header">
+                <span>Swagilicious</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="girl.html#member1" class="std-drop-item"><span class="std-drop-icon">01</span><span>Fira (Talker)</span></a>
+            <a href="girl.html#member2" class="std-drop-item"><span class="std-drop-icon">02</span><span>Sarveena (Power Girl)</span></a>
+            <a href="girl.html#member3" class="std-drop-item"><span class="std-drop-icon">03</span><span>Mellyza (Media)</span></a>
+            <a href="girl.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Aliah (Sub Web Lead)</span></a>
+              </div>
+              <a href="girl.html" class="std-drop-footer">Meet the Swagilicious Crew</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="assignment.html" class="std-drop-trigger">Assignments <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="assignment.html" class="std-drop-header">
+                <span>Assignments</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="assignment.html" class="std-drop-item"><span class="std-drop-icon">ALL</span><span>All Assignments</span></a>
+            <a href="assignment.html?filter=web" class="std-drop-item"><span class="std-drop-icon">WEB</span><span>DFT3013 &middot; Web Design</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">C++</span><span>DFC1023 &middot; Programming</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">SQL</span><span>DFC2043 &middot; Database Systems</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">OS</span><span>DFC2013 &middot; Operating Systems</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">MTH</span><span>DBM2023 &middot; Discrete Math</span></a>
+            <a href="index.html" class="std-drop-item"><span class="std-drop-icon">P01</span><span>Personal Biodata Portfolio</span></a>
+            <a href="https://klpowerx.github.io/myFirstPagee/" class="std-drop-item" target="_blank" rel="noopener noreferrer"><span class="std-drop-icon">EXT</span><span>My First Web Page (GitHub)</span></a>
+              </div>
+              <a href="assignment.html" class="std-drop-footer">View All Coursework &amp; Lab Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="arcade.html" class="std-drop-trigger std-active">Arcade <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="arcade.html" class="std-drop-header">
+                <span>Arcade</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="mario.html" class="std-drop-item"><span class="std-drop-icon">01</span><span>Super Cosmic Runner</span></a>
+            <a href="game.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Cosmic Orb Catcher</span></a>
+            <a href="elden.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Elden Cosmic: Boss Duel</span></a>
+            <a href="surfers.html" class="std-drop-item"><span class="std-drop-icon">04</span><span>Cosmic Surfers</span></a>
+            <a href="volleyball.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Cosmic Spike: Volleyball</span></a>
+            <a href="stardew.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Cosmic Valley: Farm Sim</span></a>
+            <a href="hellokitty.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Cosmic Kitty Cafe</span></a>
+            <a href="tangkap-buah/index.html" class="std-drop-item"><span class="std-drop-icon">08</span><span>Tangkap Buah</span></a>
+            <a href="snake.html" class="std-drop-item"><span class="std-drop-icon">09</span><span>Cosmic Snake</span></a>
+            <a href="memory.html" class="std-drop-item"><span class="std-drop-icon">10</span><span>Cosmic Memory</span></a>
+              </div>
+              <a href="arcade.html" class="std-drop-footer">Open Full Arcade Hub &amp; High Scores</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="std-nav-right">
+      <span id="live-clock" class="std-clock" aria-live="off"></span>
+      <button type="button" class="std-menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      <button id="theme-btn" class="std-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+  <nav class="std-mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <details class="std-mob-group">
+      <summary>Cosmic Guys</summary>
+      <div class="std-mob-sub">
+        <a href="index.html#details">Syahmi (Web Lead)</a>
+        <a href="RayyanResume/rayyanResume.html">Rayyan (Strategist)</a>
+        <a href="luqmanResume/New1.html">Luqman (Egoist)</a>
+        <a href="boy.html#member4">Alif 'Imran (Selective)</a>
+        <a href="muaz.html">Muaz</a>
+        <a href="taib.html">Taib</a>
+        <a href="kyle.html">Zahin (Kyle)</a>
+        <a href="boy.html"><strong>All Cosmic Guys</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Swagilicious</summary>
+      <div class="std-mob-sub">
+        <a href="girl.html#member1">Fira (Talker)</a>
+        <a href="girl.html#member2">Sarveena (Power Girl)</a>
+        <a href="girl.html#member3">Mellyza (Media)</a>
+        <a href="girl.html#member4">Aliah (Sub Web Lead)</a>
+        <a href="girl.html"><strong>All Swagilicious</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Assignments</summary>
+      <div class="std-mob-sub">
+        <a href="assignment.html">All Assignments</a>
+        <a href="assignment.html?filter=web">DFT3013 &middot; Web Design</a>
+        <a href="assignment.html?filter=programming">DFC1023 &middot; Programming</a>
+        <a href="assignment.html?filter=database">DFC2043 &middot; Database Systems</a>
+        <a href="assignment.html?filter=database">DFC2013 &middot; Operating Systems</a>
+        <a href="assignment.html?filter=programming">DBM2023 &middot; Discrete Math</a>
+        <a href="index.html">Personal Biodata Portfolio</a>
+        <a href="https://klpowerx.github.io/myFirstPagee/" target="_blank" rel="noopener noreferrer">My First Web Page (GitHub)</a>
+        <a href="assignment.html"><strong>All Assignments</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Arcade</summary>
+      <div class="std-mob-sub">
+        <a href="mario.html">Super Cosmic Runner</a>
+        <a href="game.html">Cosmic Orb Catcher</a>
+        <a href="elden.html">Elden Cosmic: Boss Duel</a>
+        <a href="surfers.html">Cosmic Surfers</a>
+        <a href="volleyball.html">Cosmic Spike: Volleyball</a>
+        <a href="stardew.html">Cosmic Valley: Farm Sim</a>
+        <a href="hellokitty.html">Cosmic Kitty Cafe</a>
+        <a href="tangkap-buah/index.html">Tangkap Buah</a>
+        <a href="snake.html">Cosmic Snake</a>
+        <a href="memory.html">Cosmic Memory</a>
+        <a href="arcade.html"><strong>Open Arcade Hub</strong></a>
+      </div>
+    </details>
+  </nav>
+  <div class="std-progress-line" aria-hidden="true"></div>
+
+  <!-- Main Volleyball Container -->
+  <main class="container">
+    
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" style="justify-content: center; margin-bottom: 12px;">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="arcade.html">Cosmic Arcade</a>
+        <span class="sep">&rsaquo;</span>
+        <span>Cosmic Spike</span>
+      </nav>
+      <h1 class="subpage-title" style="text-align: center;">COSMIC SPIKE: VOLLEYBALL</h1>
+      <p class="subpage-desc" style="text-align: center; margin: 0 auto 24px;">
+        <strong>1P Mode:</strong> <strong>A / D</strong> Move &bull; <strong>W</strong> Jump &bull; <strong>Space</strong> Air Spike &nbsp;|&nbsp; <strong>2P Mode:</strong> <strong>&larr; / &rarr;</strong> + <strong>&uarr;</strong> + <strong>Enter</strong>
+      </p>
+    </div>
+
+    <!-- Live Match Scoreboard -->
+    <div class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">TEAM COSMIC (P1)</span>
+        <span id="p1-score" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">MATCHES WON</span>
+        <span id="wins-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span id="p2-label" class="score-label">COSMIC BOT (CPU)</span>
+        <span id="p2-score" class="score-num">0</span>
+      </div>
+    </div>
+
+    <!-- Volleyball Court Canvas Arena -->
+    <div class="game-arena">
+      <canvas id="volleyCanvas" width="840" height="460" style="cursor: default;"></canvas>
+
+      <!-- Start / Match Over Overlay -->
+      <div id="game-overlay" class="game-overlay">
+        <h2 id="overlay-title" style="letter-spacing: 2px; color: #34d399;">BEACH COURT READY</h2>
+        <p id="overlay-msg">First to 7 points wins! Max 3 hits per side. Jump near the net and press Space to smash a Power Spike!</p>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+          <button id="start-1p-btn" class="action-btn start-game-btn">1P vs Cosmic Bot</button>
+          <button id="start-2p-btn" class="action-btn start-game-btn" style="background-color: #2563eb;">2P Local Duel</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Volleyball Rules & Controls Legend -->
+    <div class="game-legend">
+      <div class="legend-item"><span class="dot green"></span> <strong>Air Spike</strong>: Jump + Space (P1) / Enter (P2)</div>
+      <div class="legend-item"><span class="dot gold"></span> <strong>3-Hit Rule</strong>: Max 3 touches before crossing net</div>
+      <div class="legend-item"><span class="dot red"></span> <strong>Win Condition</strong>: First to 7 Points</div>
+    </div>
+
+  </main>
+
+    <!-- Standardized Footer -->
+  <footer class="std-footer">
+    <div class="std-footer-inner">
+      <div class="std-footer-brand">
+        <strong>MY BIODATA</strong>
+        <p>Muhammad Syahmi Hakimi &middot; Politeknik METrO Kuala Lumpur</p>
+      </div>
+      <div class="std-footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">Cosmic Guys</a>
+        <a href="girl.html">Swagilicious</a>
+        <a href="assignment.html">Assignments</a>
+        <a href="arcade.html">Arcade</a>
+        <a href="#" class="std-back-top">&uarr; Top</a>
+      </div>
+    </div>
+    <div class="std-footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+  <div id="theme-toast" class="theme-toast" role="status" aria-live="polite"></div>
+
+  <!-- Combined JavaScript (Theme, Clock & Arcade Volleyball Engine) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.getElementById('theme-btn');
+      const liveClock = document.getElementById('live-clock');
+      const themeToast = document.getElementById('theme-toast');
+      let toastTimer;
+
+      // 1. Load Saved Theme
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+        if (themeBtn) themeBtn.textContent = 'Light Mode';
+      }
+
+      // 2. Dark Mode Toggle + Pop-Up Notification
+      if (themeBtn) {
+        /* theme toggle handled by /fun.js */
+      }
+
+      // 3. Live Date & Clock
+      function updateClock() {
+        if (!liveClock) return;
+        const now = new Date();
+        const dateString = now.toLocaleDateString('en-MY', {
+          weekday: 'short',
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+        const timeString = now.toLocaleTimeString('en-MY', {
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+        liveClock.textContent = `${dateString} • ${timeString}`;
+      }
+      
+      /* clock handled by /fun.js */
+
+      // 4. Fade-In Header Text
+      const fadeElements = document.querySelectorAll('.fade-text');
+      setTimeout(() => {
+        fadeElements.forEach((el) => el.classList.add('visible'));
+      }, 100);
+
+      // ==========================================
+      // 5. COSMIC SPIKE: ARCADE VOLLEYBALL ENGINE
+      // ==========================================
+      const canvas = document.getElementById('volleyCanvas');
+      const ctx = canvas.getContext('2d');
+      const start1pBtn = document.getElementById('start-1p-btn');
+      const start2pBtn = document.getElementById('start-2p-btn');
+      const overlay = document.getElementById('game-overlay');
+      const overlayTitle = document.getElementById('overlay-title');
+      const overlayMsg = document.getElementById('overlay-msg');
+      const p1ScoreEl = document.getElementById('p1-score');
+      const p2ScoreEl = document.getElementById('p2-score');
+      const p2LabelEl = document.getElementById('p2-label');
+      const winsEl = document.getElementById('wins-val');
+
+      let wins = Number(localStorage.getItem('volleyWins')) || 0;
+      winsEl.textContent = wins;
+
+      let isPlaying = false;
+      let isTwoPlayer = false;
+      let animationId;
+      let pointPauseTimer = 0;
+      let pointBannerText = '';
+      let screenShake = 0;
+      let sparks = [];
+
+      const groundY = 405;
+      const net = {
+        x: canvas.width / 2 - 6,
+        y: groundY - 125,
+        width: 12,
+        height: 125
+      };
+
+      const winPoints = 7;
+      let score1 = 0;
+      let score2 = 0;
+      let server = 1; // 1 = Left (P1), 2 = Right (P2/CPU)
+
+      // Players (Semi-circle Slime / Athlete style for crisp arcade physics)
+      const p1 = {
+        x: 200,
+        y: groundY,
+        vx: 0,
+        vy: 0,
+        radius: 38,
+        speed: 6.2,
+        jumpPower: -13.5,
+        grounded: true,
+        spikeTimer: 0,
+        color: '#009c49'
+      };
+
+      const p2 = {
+        x: 640,
+        y: groundY,
+        vx: 0,
+        vy: 0,
+        radius: 38,
+        speed: 6.0,
+        jumpPower: -13.5,
+        grounded: true,
+        spikeTimer: 0,
+        color: '#2563eb'
+      };
+
+      // Volleyball Physics Object
+      const ball = {
+        x: 200,
+        y: 180,
+        vx: 0,
+        vy: 0,
+        radius: 18,
+        gravity: 0.42,
+        isSpiked: false,
+        lastSide: 1, // 1 = left court, 2 = right court
+        touches: 0,
+        trail: []
+      };
+
+      const keys = {
+        a: false, d: false, w: false, space: false,
+        left: false, right: false, up: false, enter: false
+      };
+
+      document.addEventListener('keydown', (e) => {
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(e.key) && isPlaying) {
+          e.preventDefault();
+        }
+        if (e.key === 'a' || e.key === 'A') keys.a = true;
+        if (e.key === 'd' || e.key === 'D') keys.d = true;
+        if (e.key === 'w' || e.key === 'W') keys.w = true;
+        if (e.key === ' ') keys.space = true;
+
+        if (e.key === 'ArrowLeft') keys.left = true;
+        if (e.key === 'ArrowRight') keys.right = true;
+        if (e.key === 'ArrowUp') keys.up = true;
+        if (e.key === 'Enter') keys.enter = true;
+      });
+
+      document.addEventListener('keyup', (e) => {
+        if (e.key === 'a' || e.key === 'A') keys.a = false;
+        if (e.key === 'd' || e.key === 'D') keys.d = false;
+        if (e.key === 'w' || e.key === 'W') keys.w = false;
+        if (e.key === ' ') keys.space = false;
+
+        if (e.key === 'ArrowLeft') keys.left = false;
+        if (e.key === 'ArrowRight') keys.right = false;
+        if (e.key === 'ArrowUp') keys.up = false;
+        if (e.key === 'Enter') keys.enter = false;
+      });
+
+      function spawnSparks(x, y, color, count = 12) {
+        for (let i = 0; i < count; i++) {
+          sparks.push({
+            x,
+            y,
+            vx: (Math.random() - 0.5) * 8,
+            vy: (Math.random() - 0.5) * 8,
+            color,
+            life: 22
+          });
+        }
+      }
+
+      function setupServe(servingTeam) {
+        p1.x = 200;
+        p1.y = groundY;
+        p1.vx = 0;
+        p1.vy = 0;
+        p1.grounded = true;
+        p1.spikeTimer = 0;
+
+        p2.x = 640;
+        p2.y = groundY;
+        p2.vx = 0;
+        p2.vy = 0;
+        p2.grounded = true;
+        p2.spikeTimer = 0;
+
+        ball.x = servingTeam === 1 ? 200 : 640;
+        ball.y = 170;
+        ball.vx = 0;
+        ball.vy = -2;
+        ball.isSpiked = false;
+        ball.lastSide = servingTeam;
+        ball.touches = 0;
+        ball.trail = [];
+      }
+
+      function scorePoint(winner, reasonText) {
+        if (winner === 1) {
+          score1++;
+          p1ScoreEl.textContent = score1;
+          server = 1;
+        } else {
+          score2++;
+          p2ScoreEl.textContent = score2;
+          server = 2;
+        }
+
+        screenShake = 8;
+        spawnSparks(ball.x, ball.y, winner === 1 ? '#009c49' : '#2563eb', 18);
+
+        // Check Match Victory (First to 7)
+        if (score1 >= winPoints || score2 >= winPoints) {
+          isPlaying = false;
+          cancelAnimationFrame(animationId);
+
+          if (score1 >= winPoints) {
+            if (!isTwoPlayer) {
+              wins++;
+              localStorage.setItem('volleyWins', wins);
+              winsEl.textContent = wins;
+            }
+            overlayTitle.textContent = isTwoPlayer ? 'PLAYER 1 WINS THE MATCH!' : 'CHAMPIONSHIP VICTORY!';
+            overlayTitle.style.color = '#34d399';
+          } else {
+            overlayTitle.textContent = isTwoPlayer ? 'PLAYER 2 WINS THE MATCH!' : 'COSMIC BOT WINS!';
+            overlayTitle.style.color = '#60a5fa';
+          }
+
+          overlayMsg.textContent = `Final Score: ${score1} – ${score2}. Challenge again?`;
+          overlay.classList.remove('hidden');
+          return;
+        }
+
+        pointBannerText = reasonText;
+        pointPauseTimer = 65;
+      }
+
+      function handlePlayerPhysics(player, minX, maxX, moveLeft, moveRight, jump, spike) {
+        if (player.spikeTimer > 0) player.spikeTimer--;
+
+        if (moveLeft) player.vx = -player.speed;
+        else if (moveRight) player.vx = player.speed;
+        else player.vx = 0;
+
+        if (jump && player.grounded) {
+          player.vy = player.jumpPower;
+          player.grounded = false;
+        }
+
+        // Trigger Power Spike while airborne
+        if (spike && !player.grounded && player.spikeTimer === 0) {
+          player.spikeTimer = 14;
+        }
+
+        player.x += player.vx;
+        if (player.x - player.radius < minX) player.x = minX + player.radius;
+        if (player.x + player.radius > maxX) player.x = maxX - player.radius;
+
+        player.vy += 0.68;
+        player.y += player.vy;
+        if (player.y >= groundY) {
+          player.y = groundY;
+          player.vy = 0;
+          player.grounded = true;
+        }
+      }
+
+      function updateCPU() {
+        // Smart AI predicts where ball will land on right court
+        let targetX = 630;
+        if (ball.x > net.x || ball.vx > 0) {
+          targetX = Math.max(net.x + net.width + p2.radius + 10, Math.min(canvas.width - p2.radius - 10, ball.x + ball.vx * 8));
+        }
+
+        const moveLeft = p2.x > targetX + 12;
+        const moveRight = p2.x < targetX - 12;
+
+        // Jump when ball is descending close to CPU
+        const closeToBall = Math.abs(ball.x - p2.x) < 68 && ball.y > 190 && ball.y < 330 && ball.vy > 0;
+        const jump = closeToBall && p2.grounded;
+
+        // CPU Power Spike near the net!
+        const spike = !p2.grounded && Math.abs(ball.x - p2.x) < 65 && p2.x < net.x + 150;
+
+        handlePlayerPhysics(p2, net.x + net.width, canvas.width, moveLeft, moveRight, jump, spike);
+      }
+
+      function checkSlimeBallCollision(player, sideId) {
+        // Player body is an upper semi-circle centered at (player.x, player.y)
+        const dx = ball.x - player.x;
+        const dy = ball.y - player.y;
+        const dist = Math.hypot(dx, dy);
+        const minDist = player.radius + ball.radius;
+
+        if (dist < minDist && dy <= 12) {
+          // Track 3-hit rule per side
+          if (ball.lastSide !== sideId) {
+            ball.lastSide = sideId;
+            ball.touches = 1;
+          } else {
+            ball.touches++;
+            if (ball.touches > 3) {
+              scorePoint(sideId === 1 ? 2 : 1, '4 HITS FOUL!');
+              return;
+            }
+          }
+
+          // Normalize collision angle
+          const nx = dx / (dist || 1);
+          const ny = Math.min(-0.35, dy / (dist || 1));
+
+          // Push ball outside player radius
+          ball.x = player.x + nx * (minDist + 2);
+          ball.y = player.y + ny * (minDist + 2);
+
+          // Check if player performed an Aerial Power Spike!
+          if (!player.grounded && player.spikeTimer > 0) {
+            const dir = sideId === 1 ? 1 : -1;
+            ball.vx = dir * 13.5;
+            ball.vy = 6.5; // Sharp downward slam over net!
+            ball.isSpiked = true;
+            screenShake = 6;
+            spawnSparks(ball.x, ball.y, '#fbbf24', 14);
+          } else {
+            // Standard Bump / Set
+            const hitSpeed = 10.5;
+            ball.vx = nx * hitSpeed + player.vx * 0.45;
+            ball.vy = ny * hitSpeed - 1.5;
+            ball.isSpiked = false;
+            spawnSparks(ball.x, ball.y, '#ffffff', 6);
+          }
+        }
+      }
+
+      function update() {
+        if (!isPlaying) return;
+
+        if (screenShake > 0) screenShake--;
+
+        // Update Sparks
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          sparks[i].x += sparks[i].vx;
+          sparks[i].y += sparks[i].vy;
+          sparks[i].life--;
+          if (sparks[i].life <= 0) sparks.splice(i, 1);
+        }
+
+        // Pause briefly between points to show score banner
+        if (pointPauseTimer > 0) {
+          pointPauseTimer--;
+          if (pointPauseTimer === 0) {
+            pointBannerText = '';
+            setupServe(server);
+          }
+          draw();
+          animationId = requestAnimationFrame(update);
+          return;
+        }
+
+        // Update Player 1 (Left Court)
+        handlePlayerPhysics(p1, 0, net.x, keys.a, keys.d, keys.w, keys.space);
+
+        // Update Player 2 or CPU (Right Court)
+        if (isTwoPlayer) {
+          handlePlayerPhysics(p2, net.x + net.width, canvas.width, keys.left, keys.right, keys.up, keys.enter);
+        } else {
+          updateCPU();
+        }
+
+        // Update Volleyball Physics
+        ball.vy += ball.gravity;
+        ball.x += ball.vx;
+        ball.y += ball.vy;
+
+        // Keep trail for spike visual
+        ball.trail.push({ x: ball.x, y: ball.y, spiked: ball.isSpiked });
+        if (ball.trail.length > 10) ball.trail.shift();
+
+        // Side Wall Bounces
+        if (ball.x - ball.radius < 0) {
+          ball.x = ball.radius;
+          ball.vx *= -0.82;
+        }
+        if (ball.x + ball.radius > canvas.width) {
+          ball.x = canvas.width - ball.radius;
+          ball.vx *= -0.82;
+        }
+
+        // Net Collision
+        if (
+          ball.x + ball.radius > net.x &&
+          ball.x - ball.radius < net.x + net.width &&
+          ball.y + ball.radius > net.y
+        ) {
+          if (ball.y - ball.vy + ball.radius <= net.y + 6) {
+            // Top of net bounce
+            ball.y = net.y - ball.radius;
+            ball.vy = -Math.abs(ball.vy) * 0.75;
+          } else {
+            // Side of net bounce
+            if (ball.x < net.x + net.width / 2) {
+              ball.x = net.x - ball.radius;
+              ball.vx = -Math.abs(ball.vx) * 0.75;
+            } else {
+              ball.x = net.x + net.width + ball.radius;
+              ball.vx = Math.abs(ball.vx) * 0.75;
+            }
+          }
+        }
+
+        // Player Collisions
+        checkSlimeBallCollision(p1, 1);
+        if (pointPauseTimer > 0) {
+          draw();
+          animationId = requestAnimationFrame(update);
+          return;
+        }
+        checkSlimeBallCollision(p2, 2);
+        if (pointPauseTimer > 0) {
+          draw();
+          animationId = requestAnimationFrame(update);
+          return;
+        }
+
+        // Ground Touch = Point Scored!
+        if (ball.y + ball.radius >= groundY) {
+          ball.y = groundY - ball.radius;
+          if (ball.x < canvas.width / 2) {
+            scorePoint(2, isTwoPlayer ? 'POINT P2!' : 'POINT COSMIC BOT!');
+          } else {
+            scorePoint(1, 'POINT TEAM COSMIC!');
+          }
+        }
+
+        draw();
+        if (isPlaying) animationId = requestAnimationFrame(update);
+      }
+
+      function draw() {
+        const isDark = document.body.classList.contains('dark-mode');
+        const w = canvas.width;
+        const h = canvas.height;
+
+        ctx.save();
+        if (screenShake > 0) {
+          ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
+        }
+
+        // 1. Tropical Sunset / Night Beach Sky
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, groundY);
+        if (isDark) {
+          skyGrad.addColorStop(0, '#090d16');
+          skyGrad.addColorStop(1, '#1e293b');
+        } else {
+          skyGrad.addColorStop(0, '#0284c7');
+          skyGrad.addColorStop(0.65, '#7dd3fc');
+          skyGrad.addColorStop(1, '#fef08a');
+        }
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, w, groundY);
+
+        // Glowing Sun / Moon
+        ctx.fillStyle = isDark ? 'rgba(248, 250, 252, 0.15)' : 'rgba(254, 240, 138, 0.75)';
+        ctx.beginPath();
+        ctx.arc(w * 0.5, 115, 48, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 2. Beach Sand Court & Center Line
+        ctx.fillStyle = isDark ? '#334155' : '#fde68a';
+        ctx.fillRect(0, groundY, w, h - groundY);
+        ctx.fillStyle = '#009c49';
+        ctx.fillRect(0, groundY, w, 5);
+
+        // 3. Center Volleyball Net & Top White Tape
+        ctx.fillStyle = isDark ? '#94a3b8' : '#475569';
+        ctx.fillRect(net.x, net.y, net.width, net.height);
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(net.x - 2, net.y, net.width + 4, 10);
+
+        // 4. Draw Players (Semi-Circle Athletes with Eyes & Spike Aura)
+        [p1, p2].forEach((pl, idx) => {
+          // Ground Shadow
+          ctx.fillStyle = 'rgba(0,0,0,0.22)';
+          ctx.beginPath();
+          ctx.ellipse(pl.x, groundY + 4, pl.radius * 0.85, 6, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Spike Power Glow
+          if (pl.spikeTimer > 0) {
+            ctx.strokeStyle = '#fbbf24';
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.arc(pl.x, pl.y, pl.radius + 7, Math.PI, 0);
+            ctx.stroke();
+          }
+
+          // Semi-circle Body
+          ctx.fillStyle = pl.color;
+          ctx.beginPath();
+          ctx.arc(pl.x, pl.y, pl.radius, Math.PI, 0);
+          ctx.closePath();
+          ctx.fill();
+
+          // Headband
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 4;
+          ctx.beginPath();
+          ctx.arc(pl.x, pl.y, pl.radius - 4, Math.PI * 1.15, Math.PI * 1.85);
+          ctx.stroke();
+
+          // Eye looking toward net
+          const eyeX = idx === 0 ? pl.x + 16 : pl.x - 16;
+          ctx.fillStyle = '#ffffff';
+          ctx.beginPath();
+          ctx.arc(eyeX, pl.y - 18, 7, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#0f172a';
+          ctx.beginPath();
+          ctx.arc(eyeX + (idx === 0 ? 2 : -2), pl.y - 18, 3.5, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        // 5. Ball Trail & Volleyball
+        ball.trail.forEach((t, i) => {
+          const alpha = (i / ball.trail.length) * 0.45;
+          ctx.fillStyle = t.spiked ? `rgba(245, 158, 11, ${alpha})` : `rgba(255, 255, 255, ${alpha})`;
+          ctx.beginPath();
+          ctx.arc(t.x, t.y, ball.radius * (i / ball.trail.length), 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        ctx.beginPath();
+        ctx.arc(ball.x, ball.y, ball.radius, 0, Math.PI * 2);
+        ctx.fillStyle = ball.isSpiked ? '#f59e0b' : '#ffffff';
+        ctx.fill();
+        ctx.strokeStyle = '#1e293b';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // Volleyball Panel Seams
+        ctx.beginPath();
+        ctx.arc(ball.x - 4, ball.y, ball.radius * 0.7, -0.8, 0.8);
+        ctx.stroke();
+
+        // Touch Counter Indicator above ball (1/3, 2/3, 3/3)
+        if (ball.touches > 0) {
+          ctx.fillStyle = ball.touches === 3 ? '#ef4444' : '#009c49';
+          ctx.font = 'bold 12px Segoe UI';
+          ctx.textAlign = 'center';
+          ctx.fillText(`${ball.touches}/3`, ball.x, ball.y - ball.radius - 8);
+        }
+
+        // 6. Sparks & Point Banner
+        sparks.forEach((s) => {
+          ctx.fillStyle = s.color;
+          ctx.fillRect(s.x, s.y, 4, 4);
+        });
+
+        if (pointBannerText) {
+          ctx.fillStyle = '#fbbf24';
+          ctx.font = 'bold 28px Segoe UI';
+          ctx.textAlign = 'center';
+          ctx.fillText(pointBannerText, w / 2, 165);
+        }
+
+        ctx.restore();
+      }
+
+      function startMatch(twoPlayers) {
+        isTwoPlayer = twoPlayers;
+        p2LabelEl.textContent = isTwoPlayer ? 'PLAYER 2 (ARROWS)' : 'COSMIC BOT (CPU)';
+        score1 = 0;
+        score2 = 0;
+        p1ScoreEl.textContent = '0';
+        p2ScoreEl.textContent = '0';
+        pointPauseTimer = 0;
+        pointBannerText = '';
+        server = 1;
+        setupServe(1);
+        overlay.classList.add('hidden');
+        isPlaying = true;
+        update();
+      }
+
+      start1pBtn.addEventListener('click', () => startMatch(false));
+      start2pBtn.addEventListener('click', () => startMatch(true));
+    });
+  </script>
+
+  <script src="fun.js"></script>
+</body>
+</html>

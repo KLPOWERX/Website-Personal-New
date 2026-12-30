@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Runner - Platformer Mini Game</title>
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Sticky Frosted-Glass Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo-group">
+        <span class="brand-name">MY BIODATA</span>
+        <span class="brand-tagline">Personal Profile &amp; Portfolio</span>
+      </a>
+      <span class="divider">|</span>
+      <span class="country">Malaysia</span>
+      
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#details">Details</a>
+        <a href="education.html">Education</a>
+        
+        <!-- 1. The Cosmic Guys Mega Menu -->
+        <div class="mega-dropdown">
+          <a href="boy.html" class="mega-trigger">The Cosmic Guys</a>
+          <div class="mega-menu">
+            <div class="mega-menu-inner">
+              <a href="boy.html" class="mega-header">
+                <span>The Cosmic Guys</span>
+                <span class="circle-arrow">&rarr;</span>
+              </a>
+
+              <div class="mega-grid">
+                <a href="index.html#details" class="mega-item">
+                  <div class="mega-icon">01</div>
+                  <span>Syahmi (Web Lead)</span>
+                </a>
+                <a href="RayyanResume/rayyanResume.html" class="mega-item">
+                  <div class="mega-icon">02</div>
+                  <span>Rayyan (Strategist)</span>
+                </a>
+                <a href="luqman.html" class="mega-item">
+                  <div class="mega-icon">03</div>
+                  <span>Luqman (Egoist)</span>
+                </a>
+                <a href="AlifResume/myresumeIndex2.html" class="mega-item">
+                  <div class="mega-icon">04</div>
+                  <span>Alif 'Imran (Selective)</span>
+                </a>
+                <a href="muaz.html" class="mega-item">
+                  <div class="mega-icon">05</div>
+                  <span>Muaz (Creative)</span>
+                </a>
+                <a href="taib.html" class="mega-item">
+                  <div class="mega-icon">06</div>
+                  <span>Taib (Explorer)</span>
+                </a>
+                <a href="zaim.html" class="mega-item">
+                  <div class="mega-icon">07</div>
+                  <span>Zaim (All-Rounder)</span>
+                </a>
+              </div>
+
+              <a href="boy.html#hangouts" class="mega-footer-btn">
+                Student Life &amp; Hangout Traditions
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="girl.html">Swagilicious</a>
+
+        <!-- 2. Assignments Mega Menu -->
+        <div class="mega-dropdown">
+          <a href="assignments.html" class="mega-trigger">Assignments</a>
+          <div class="mega-menu">
+            <div class="mega-menu-inner">
+              <a href="assignments.html" class="mega-header">
+                <span>My Assignments</span>
+                <span class="circle-arrow">&rarr;</span>
+              </a>
+
+              <div class="mega-grid">
+                <a href="assignments.html?filter=web" class="mega-item">
+                  <div class="mega-icon">WEB</div>
+                  <span>DFT3013 • Web Design</span>
+                </a>
+                <a href="assignments.html?filter=programming" class="mega-item">
+                  <div class="mega-icon">C++</div>
+                  <span>DFC1023 • Programming</span>
+                </a>
+                <a href="assignments.html?filter=database" class="mega-item">
+                  <div class="mega-icon">SQL</div>
+                  <span>DFC2043 • Database Systems</span>
+                </a>
+                <a href="assignments.html?filter=database" class="mega-item">
+                  <div class="mega-icon">OS</div>
+                  <span>DFC2013 • Operating Systems</span>
+                </a>
+                <a href="assignments.html?filter=programming" class="mega-item">
+                  <div class="mega-icon">MTH</div>
+                  <span>DBM2023 • Discrete Math</span>
+                </a>
+                <a href="index.html" class="mega-item">
+                  <div class="mega-icon">P01</div>
+                  <span>Project: Biodata Portfolio</span>
+                </a>
+              </div>
+
+              <a href="assignments.html" class="mega-footer-btn">
+                View All Coursework &amp; Lab Projects
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="mario.html" class="active-link">Mini Game</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <span id="live-clock" class="live-clock"></span>
+      <button id="theme-btn" class="action-btn">Dark Mode</button>
+    </div>
+  </header>
+
+  <!-- Animated Green Accent Line -->
+  <div class="progress-line"></div>
+
+  <!-- Main Platformer Container -->
+  <main class="container">
+    
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" style="justify-content: center; margin-bottom: 12px;">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <span>Cosmic Platformer</span>
+      </nav>
+      <h1 class="subpage-title" style="text-align: center;">SUPER COSMIC RUNNER</h1>
+      <p class="subpage-desc" style="text-align: center; margin: 0 auto 28px;">
+        Use <strong>A / D</strong> or <strong>&larr; / &rarr;</strong> to run, and <strong>W / &uarr; / Space</strong> to jump! Hit <strong>?</strong> blocks, stomp red bugs, and reach the flagpole.
+      </p>
+    </div>
+
+    <!-- Live Scoreboard Bar -->
+    <div class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">SCORE</span>
+        <span id="score-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">HIGH SCORE</span>
+        <span id="highscore-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">LIVES</span>
+        <span id="lives-val" class="score-num">3</span>
+      </div>
+    </div>
+
+    <!-- Platformer Canvas Arena -->
+    <div class="game-arena">
+      <canvas id="marioCanvas" width="840" height="440" style="cursor: default;"></canvas>
+
+      <!-- Start / Win / Game Over Overlay -->
+      <div id="game-overlay" class="game-overlay">
+        <h2 id="overlay-title">World 1-1: Cosmic Campus</h2>
+        <p id="overlay-msg">Collect coins, hit ? blocks, stomp bugs, and reach the green flagpole!</p>
+        <button id="start-btn" class="action-btn start-game-btn">Start Adventure</button>
+      </div>
+    </div>
+
+    <!-- Controls & Legend -->
+    <div class="game-legend">
+      <div class="legend-item"><span class="dot gold"></span> Coin / ? Block: <strong>+25 / +50 pts</strong></div>
+      <div class="legend-item"><span class="dot red"></span> Stomp Bug: <strong>+100 pts</strong></div>
+      <div class="legend-item"><span class="dot green"></span> Goal Flagpole: <strong>+500 Bonus</strong></div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">MY BIODATA</span>
+        <p>Muhammad Syahmi Hakimi • Politeknik METrO Kuala Lumpur</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">The Cosmic Guys</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="mario.html">Mini Game</a>
+        <a href="#" class="back-to-top">&uarr; Top</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Theme Switch Toast Pop-Up -->
+  <div id="theme-toast" class="theme-toast"></div>
+
+  <!-- Combined JavaScript (Theme, Clock & Mario-Style Platformer Engine) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.getElementById('theme-btn');
+      const liveClock = document.getElementById('live-clock');
+      const themeToast = document.getElementById('theme-toast');
+      let toastTimer;
+
+      // 1. Load Saved Theme
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+        if (themeBtn) themeBtn.textContent = 'Light Mode';
+      }
+
+      // 2. Dark Mode Toggle + Pop-Up Notification
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          document.body.classList.toggle('dark-mode');
+          const isDark = document.body.classList.contains('dark-mode');
+          themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+          localStorage.setItem('theme', isDark ? 'dark' : 'light');
+
+          if (themeToast) {
+            themeToast.textContent = isDark ? '🌙 Dark Mode Activated' : '☀️ Light Mode Activated';
+            themeToast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+              themeToast.classList.remove('show');
+            }, 2200);
+          }
+        });
+      }
+
+      // 3. Live Date & Clock
+      function updateClock() {
+        if (!liveClock) return;
+        const now = new Date();
+        const dateString = now.toLocaleDateString('en-MY', {
+          weekday: 'short',
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+        const timeString = now.toLocaleTimeString('en-MY', {
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+        liveClock.textContent = `${dateString} • ${timeString}`;
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      // 4. Fade-In Header Text
+      const fadeElements = document.querySelectorAll('.fade-text');
+      setTimeout(() => {
+        fadeElements.forEach((el) => el.classList.add('visible'));
+      }, 100);
+
+      // ==========================================
+      // 5. SUPER COSMIC RUNNER (MARIO-STYLE ENGINE)
+      // ==========================================
+      const canvas = document.getElementById('marioCanvas');
+      const ctx = canvas.getContext('2d');
+      const startBtn = document.getElementById('start-btn');
+      const overlay = document.getElementById('game-overlay');
+      const overlayTitle = document.getElementById('overlay-title');
+      const overlayMsg = document.getElementById('overlay-msg');
+      const scoreEl = document.getElementById('score-val');
+      const highScoreEl = document.getElementById('highscore-val');
+      const livesEl = document.getElementById('lives-val');
+
+      let score = 0;
+      let highScore = Number(localStorage.getItem('marioHighScore')) || 0;
+      let lives = 3;
+      let isPlaying = false;
+      let animationId;
+      let cameraX = 0;
+
+      highScoreEl.textContent = highScore;
+
+      const gravity = 0.65;
+      const keys = { left: false, right: false, up: false };
+
+      // Player Character
+      const player = {
+        x: 80,
+        y: 300,
+        width: 32,
+        height: 40,
+        vx: 0,
+        vy: 0,
+        speed: 4.8,
+        jumpPower: -13.2,
+        grounded: false,
+        facing: 'right',
+        invincibleTimer: 0
+      };
+
+      // Level Objects
+      let groundSegments = [];
+      let platforms = [];
+      let mysteryBlocks = [];
+      let coins = [];
+      let enemies = [];
+      let popups = [];
+      const flagpole = { x: 2650, y: 140, width: 10, height: 240 };
+
+      function buildLevel() {
+        cameraX = 0;
+        player.x = 80;
+        player.y = 300;
+        player.vx = 0;
+        player.vy = 0;
+        player.grounded = false;
+        player.invincibleTimer = 0;
+
+        // Ground sections (with gaps/pits to jump over!)
+        groundSegments = [
+          { x: 0, y: 380, width: 680, height: 60 },
+          { x: 780, y: 380, width: 650, height: 60 },
+          { x: 1540, y: 380, width: 520, height: 60 },
+          { x: 2160, y: 380, width: 750, height: 60 }
+        ];
+
+        // Floating Brick Platforms
+        platforms = [
+          { x: 240, y: 270, width: 120, height: 24 },
+          { x: 460, y: 210, width: 140, height: 24 },
+          { x: 680, y: 300, width: 80, height: 24 }, // Pit bridge
+          { x: 920, y: 260, width: 150, height: 24 },
+          { x: 1160, y: 190, width: 140, height: 24 },
+          { x: 1430, y: 290, width: 90, height: 24 }, // Pit bridge
+          { x: 1680, y: 250, width: 160, height: 24 },
+          { x: 1920, y: 180, width: 120, height: 24 },
+          { x: 2260, y: 270, width: 140, height: 24 }
+        ];
+
+        // Mystery "?" Blocks (hit from below!)
+        mysteryBlocks = [
+          { x: 284, y: 170, width: 32, height: 32, used: false },
+          { x: 980, y: 150, width: 32, height: 32, used: false },
+          { x: 1744, y: 140, width: 32, height: 32, used: false },
+          { x: 2314, y: 160, width: 32, height: 32, used: false }
+        ];
+
+        // Collectible Gold Coins
+        coins = [
+          { x: 260, y: 235, r: 9, collected: false },
+          { x: 300, y: 235, r: 9, collected: false },
+          { x: 340, y: 235, r: 9, collected: false },
+          { x: 500, y: 175, r: 9, collected: false },
+          { x: 540, y: 175, r: 9, collected: false },
+          { x: 720, y: 260, r: 9, collected: false },
+          { x: 1190, y: 155, r: 9, collected: false },
+          { x: 1230, y: 155, r: 9, collected: false },
+          { x: 1270, y: 155, r: 9, collected: false },
+          { x: 1950, y: 145, r: 9, collected: false },
+          { x: 1990, y: 145, r: 9, collected: false }
+        ];
+
+        // Patrolling Red Bug Enemies
+        enemies = [
+          { x: 420, y: 350, width: 32, height: 30, vx: -1.6, minX: 320, maxX: 630, alive: true },
+          { x: 1050, y: 350, width: 32, height: 30, vx: -2.0, minX: 820, maxX: 1380, alive: true },
+          { x: 1200, y: 160, width: 32, height: 30, vx: 1.4, minX: 1160, maxX: 1268, alive: true },
+          { x: 1750, y: 350, width: 32, height: 30, vx: -2.2, minX: 1560, maxX: 2010, alive: true },
+          { x: 2350, y: 350, width: 32, height: 30, vx: -2.4, minX: 2180, maxX: 2560, alive: true }
+        ];
+
+        popups = [];
+      }
+
+      // Keyboard Controls
+      document.addEventListener('keydown', (e) => {
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(e.key)) {
+          if (isPlaying) e.preventDefault();
+        }
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = true;
+        if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = true;
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W' || e.key === ' ') keys.up = true;
+      });
+
+      document.addEventListener('keyup', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = false;
+        if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = false;
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W' || e.key === ' ') keys.up = false;
+      });
+
+      function addPopup(text, x, y, color = '#fbbf24') {
+        popups.push({ text, x, y, color, life: 45 });
+      }
+
+      function addScore(pts) {
+        score += pts;
+        scoreEl.textContent = score;
+        if (score > highScore) {
+          highScore = score;
+          highScoreEl.textContent = highScore;
+          localStorage.setItem('marioHighScore', highScore);
+        }
+      }
+
+      function loseLife() {
+        lives--;
+        livesEl.textContent = lives;
+        if (lives <= 0) {
+          isPlaying = false;
+          cancelAnimationFrame(animationId);
+          overlayTitle.textContent = 'Game Over!';
+          overlayMsg.textContent = `Final Score: ${score} pts. Try again to reach the flagpole!`;
+          startBtn.textContent = 'Play Again';
+          overlay.classList.remove('hidden');
+        } else {
+          // Respawn at start with brief invincibility
+          cameraX = 0;
+          player.x = 80;
+          player.y = 260;
+          player.vx = 0;
+          player.vy = 0;
+          player.invincibleTimer = 90;
+        }
+      }
+
+      function winLevel() {
+        isPlaying = false;
+        cancelAnimationFrame(animationId);
+        addScore(500);
+        overlayTitle.textContent = 'Stage Clear! 🎉';
+        overlayMsg.textContent = `You reached the flagpole! Total Score: ${score} pts`;
+        startBtn.textContent = 'Play Again';
+        overlay.classList.remove('hidden');
+      }
+
+      function rectIntersect(a, b) {
+        return (
+          a.x < b.x + b.width &&
+          a.x + a.width > b.x &&
+          a.y < b.y + b.height &&
+          a.y + a.height > b.y
+        );
+      }
+
+      function update() {
+        if (!isPlaying) return;
+
+        if (player.invincibleTimer > 0) player.invincibleTimer--;
+
+        // Horizontal Movement
+        if (keys.right) {
+          player.vx = player.speed;
+          player.facing = 'right';
+        } else if (keys.left) {
+          player.vx = -player.speed;
+          player.facing = 'left';
+        } else {
+          player.vx *= 0.8;
+          if (Math.abs(player.vx) < 0.2) player.vx = 0;
+        }
+
+        // Jump
+        if (keys.up && player.grounded) {
+          player.vy = player.jumpPower;
+          player.grounded = false;
+        }
+
+        // Apply Gravity
+        player.vy += gravity;
+
+        // Move X & resolve horizontal block collisions
+        player.x += player.vx;
+        if (player.x < 0) player.x = 0;
+
+        const allSolids = [...groundSegments, ...platforms, ...mysteryBlocks];
+        allSolids.forEach((solid) => {
+          if (rectIntersect(player, solid)) {
+            if (player.vx > 0) player.x = solid.x - player.width;
+            else if (player.vx < 0) player.x = solid.x + solid.width;
+          }
+        });
+
+        // Move Y & resolve vertical block collisions
+        player.y += player.vy;
+        player.grounded = false;
+
+        allSolids.forEach((solid) => {
+          if (rectIntersect(player, solid)) {
+            if (player.vy > 0) {
+              // Landed on top
+              player.y = solid.y - player.height;
+              player.vy = 0;
+              player.grounded = true;
+            } else if (player.vy < 0) {
+              // Hit head from below
+              player.y = solid.y + solid.height;
+              player.vy = 1;
+
+              // Trigger Mystery "?" Block
+              if (solid.hasOwnProperty('used') && !solid.used) {
+                solid.used = true;
+                addScore(50);
+                addPopup('+50', solid.x + 6, solid.y - 10);
+              }
+            }
+          }
+        });
+
+        // Pit Fall Check
+        if (player.y > canvas.height + 40) {
+          loseLife();
+          if (!isPlaying) return;
+        }
+
+        // Collect Coins
+        coins.forEach((c) => {
+          if (!c.collected) {
+            const coinBox = { x: c.x - c.r, y: c.y - c.r, width: c.r * 2, height: c.r * 2 };
+            if (rectIntersect(player, coinBox)) {
+              c.collected = true;
+              addScore(25);
+              addPopup('+25', c.x - 10, c.y - 12);
+            }
+          }
+        });
+
+        // Update Enemies & Stomp Check
+        enemies.forEach((en) => {
+          if (!en.alive) return;
+          en.x += en.vx;
+          if (en.x <= en.minX || en.x + en.width >= en.maxX) {
+            en.vx *= -1;
+          }
+
+          if (rectIntersect(player, en)) {
+            // Stomp if falling onto top half of enemy
+            if (player.vy > 0 && player.y + player.height - player.vy <= en.y + 16) {
+              en.alive = false;
+              player.vy = -9.5; // Bounce up!
+              addScore(100);
+              addPopup('+100', en.x, en.y - 10, '#34d399');
+            } else if (player.invincibleTimer === 0) {
+              loseLife();
+            }
+          }
+        });
+
+        // Check Goal Flagpole
+        if (rectIntersect(player, flagpole)) {
+          winLevel();
+          return;
+        }
+
+        // Update Floating Score Popups
+        for (let i = popups.length - 1; i >= 0; i--) {
+          popups[i].y -= 0.8;
+          popups[i].life--;
+          if (popups[i].life <= 0) popups.splice(i, 1);
+        }
+
+        // Smooth Side-Scrolling Camera
+        if (player.x > cameraX + canvas.width * 0.42) {
+          cameraX = player.x - canvas.width * 0.42;
+        }
+        if (player.x < cameraX + 60 && cameraX > 0) {
+          cameraX = Math.max(0, player.x - 60);
+        }
+
+        draw();
+        animationId = requestAnimationFrame(update);
+      }
+
+      function draw() {
+        const isDark = document.body.classList.contains('dark-mode');
+
+        // Sky / Background
+        ctx.fillStyle = isDark ? '#0b1120' : '#e0f2fe';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Decorative Background Clouds / Stars
+        ctx.fillStyle = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.85)';
+        for (let i = 0; i < 8; i++) {
+          const cloudX = ((i * 420 - cameraX * 0.3) % 3200 + 3200) % 3200 - 100;
+          ctx.beginPath();
+          ctx.arc(cloudX, 75 + (i % 2) * 30, 24, 0, Math.PI * 2);
+          ctx.arc(cloudX + 24, 70 + (i % 2) * 30, 30, 0, Math.PI * 2);
+          ctx.arc(cloudX + 52, 75 + (i % 2) * 30, 22, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        ctx.save();
+        ctx.translate(-cameraX, 0);
+
+        // Draw Ground with Grass Top
+        groundSegments.forEach((g) => {
+          ctx.fillStyle = isDark ? '#334155' : '#92400e';
+          ctx.fillRect(g.x, g.y, g.width, g.height);
+          ctx.fillStyle = '#009c49'; // Fujifilm Green Grass Top
+          ctx.fillRect(g.x, g.y, g.width, 10);
+        });
+
+        // Draw Floating Platforms
+        platforms.forEach((p) => {
+          ctx.fillStyle = isDark ? '#475569' : '#b45309';
+          ctx.beginPath();
+          ctx.roundRect(p.x, p.y, p.width, p.height, 6);
+          ctx.fill();
+          ctx.strokeStyle = isDark ? '#64748b' : '#78350f';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        });
+
+        // Draw Mystery "?" Blocks
+        mysteryBlocks.forEach((b) => {
+          ctx.fillStyle = b.used ? '#64748b' : '#f59e0b';
+          ctx.beginPath();
+          ctx.roundRect(b.x, b.y, b.width, b.height, 6);
+          ctx.fill();
+          ctx.fillStyle = '#ffffff';
+          ctx.font = 'bold 18px Segoe UI';
+          ctx.textAlign = 'center';
+          ctx.fillText(b.used ? '•' : '?', b.x + b.width / 2, b.y + 23);
+        });
+
+        // Draw Gold Coins
+        coins.forEach((c) => {
+          if (c.collected) return;
+          ctx.beginPath();
+          ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
+          ctx.fillStyle = '#fbbf24';
+          ctx.fill();
+          ctx.strokeStyle = '#d97706';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        });
+
+        // Draw Enemies
+        enemies.forEach((en) => {
+          if (!en.alive) return;
+          ctx.fillStyle = '#ef4444';
+          ctx.beginPath();
+          ctx.roundRect(en.x, en.y, en.width, en.height, 8);
+          ctx.fill();
+
+          // Eyes
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(en.x + 6, en.y + 8, 6, 6);
+          ctx.fillRect(en.x + 20, en.y + 8, 6, 6);
+        });
+
+        // Draw Goal Flagpole
+        ctx.fillStyle = '#94a3b8';
+        ctx.fillRect(flagpole.x, flagpole.y, flagpole.width, flagpole.height);
+        ctx.fillStyle = '#009c49';
+        ctx.beginPath();
+        ctx.moveTo(flagpole.x + 10, flagpole.y + 8);
+        ctx.lineTo(flagpole.x + 68, flagpole.y + 28);
+        ctx.lineTo(flagpole.x + 10, flagpole.y + 48);
+        ctx.closePath();
+        ctx.fill();
+
+        // Draw Player (Cosmic Runner with Cap & Visor)
+        if (player.invincibleTimer % 6 < 3) {
+          // Body
+          ctx.fillStyle = '#009c49';
+          ctx.beginPath();
+          ctx.roundRect(player.x, player.y + 10, player.width, player.height - 10, 6);
+          ctx.fill();
+
+          // Head & Cap
+          ctx.fillStyle = '#fde68a';
+          ctx.fillRect(player.x + 4, player.y + 6, player.width - 8, 14);
+          ctx.fillStyle = '#ef4444';
+          ctx.fillRect(player.x + 2, player.y, player.width - 4, 7);
+
+          // Eye facing direction
+          ctx.fillStyle = '#111827';
+          const eyeX = player.facing === 'right' ? player.x + 20 : player.x + 8;
+          ctx.fillRect(eyeX, player.y + 10, 4, 4);
+        }
+
+        // Draw Floating Score Popups
+        popups.forEach((pop) => {
+          ctx.fillStyle = pop.color;
+          ctx.font = 'bold 15px Segoe UI';
+          ctx.fillText(pop.text, pop.x, pop.y);
+        });
+
+        ctx.restore();
+      }
+
+      function startGame() {
+        score = 0;
+        lives = 3;
+        scoreEl.textContent = score;
+        livesEl.textContent = lives;
+        buildLevel();
+        overlay.classList.add('hidden');
+        isPlaying = true;
+        update();
+      }
+
+      startBtn.addEventListener('click', startGame);
+    });
+  </script>
+
+</body>
+</html>

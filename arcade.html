@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Arcade — Choose Your Game</title>
+  <meta name="description" content="Play all 8 mini games in the Cosmic Arcade with live browser high scores, filters, and a random game picker.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Standardized 3-Zone Top Navigation Bar with Dropdowns -->
+  <header class="std-navbar">
+    <div class="std-nav-left">
+      <a href="index.html" class="std-brand">MY BIODATA</a>
+      <nav class="std-nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <div class="std-dropdown">
+          <a href="boy.html" class="std-drop-trigger">Cosmic Guys <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="boy.html" class="std-drop-header">
+                <span>Cosmic Guys</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="index.html#details" class="std-drop-item"><span class="std-drop-icon">01</span><span>Syahmi (Web Lead)</span></a>
+            <a href="RayyanResume/rayyanResume.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Rayyan (Strategist)</span></a>
+            <a href="luqmanResume/New1.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Luqman (Egoist)</span></a>
+            <a href="boy.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Alif 'Imran (Selective)</span></a>
+            <a href="muaz.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Muaz</span></a>
+            <a href="taib.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Taib</span></a>
+            <a href="kyle.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Zahin (Kyle)</span></a>
+              </div>
+              <a href="boy.html" class="std-drop-footer">View All 7 Members of The Cosmic Guys</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="girl.html" class="std-drop-trigger">Swagilicious <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="girl.html" class="std-drop-header">
+                <span>Swagilicious</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="girl.html#member1" class="std-drop-item"><span class="std-drop-icon">01</span><span>Fira (Talker)</span></a>
+            <a href="girl.html#member2" class="std-drop-item"><span class="std-drop-icon">02</span><span>Sarveena (Power Girl)</span></a>
+            <a href="girl.html#member3" class="std-drop-item"><span class="std-drop-icon">03</span><span>Mellyza (Media)</span></a>
+            <a href="girl.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Aliah (Sub Web Lead)</span></a>
+              </div>
+              <a href="girl.html" class="std-drop-footer">Meet the Swagilicious Crew</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="assignment.html" class="std-drop-trigger">Assignments <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="assignment.html" class="std-drop-header">
+                <span>Assignments</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="assignment.html" class="std-drop-item"><span class="std-drop-icon">ALL</span><span>All Assignments</span></a>
+            <a href="assignment.html?filter=web" class="std-drop-item"><span class="std-drop-icon">WEB</span><span>DFT3013 &middot; Web Design</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">C++</span><span>DFC1023 &middot; Programming</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">SQL</span><span>DFC2043 &middot; Database Systems</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">OS</span><span>DFC2013 &middot; Operating Systems</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">MTH</span><span>DBM2023 &middot; Discrete Math</span></a>
+            <a href="index.html" class="std-drop-item"><span class="std-drop-icon">P01</span><span>Personal Biodata Portfolio</span></a>
+            <a href="https://klpowerx.github.io/myFirstPagee/" class="std-drop-item" target="_blank" rel="noopener noreferrer"><span class="std-drop-icon">EXT</span><span>My First Web Page (GitHub)</span></a>
+              </div>
+              <a href="assignment.html" class="std-drop-footer">View All Coursework &amp; Lab Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="arcade.html" class="std-drop-trigger std-active">Arcade <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="arcade.html" class="std-drop-header">
+                <span>Arcade</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="mario.html" class="std-drop-item"><span class="std-drop-icon">01</span><span>Super Cosmic Runner</span></a>
+            <a href="game.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Cosmic Orb Catcher</span></a>
+            <a href="elden.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Elden Cosmic: Boss Duel</span></a>
+            <a href="surfers.html" class="std-drop-item"><span class="std-drop-icon">04</span><span>Cosmic Surfers</span></a>
+            <a href="volleyball.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Cosmic Spike: Volleyball</span></a>
+            <a href="stardew.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Cosmic Valley: Farm Sim</span></a>
+            <a href="hellokitty.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Cosmic Kitty Cafe</span></a>
+            <a href="tangkap-buah/index.html" class="std-drop-item"><span class="std-drop-icon">08</span><span>Tangkap Buah</span></a>
+            <a href="snake.html" class="std-drop-item"><span class="std-drop-icon">09</span><span>Cosmic Snake</span></a>
+            <a href="memory.html" class="std-drop-item"><span class="std-drop-icon">10</span><span>Cosmic Memory</span></a>
+              </div>
+              <a href="arcade.html" class="std-drop-footer">Open Full Arcade Hub &amp; High Scores</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="std-nav-right">
+      <span id="live-clock" class="std-clock" aria-live="off"></span>
+      <button type="button" class="std-menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      <button id="theme-btn" class="std-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+  <nav class="std-mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <details class="std-mob-group">
+      <summary>Cosmic Guys</summary>
+      <div class="std-mob-sub">
+        <a href="index.html#details">Syahmi (Web Lead)</a>
+        <a href="RayyanResume/rayyanResume.html">Rayyan (Strategist)</a>
+        <a href="luqmanResume/New1.html">Luqman (Egoist)</a>
+        <a href="boy.html#member4">Alif 'Imran (Selective)</a>
+        <a href="muaz.html">Muaz</a>
+        <a href="taib.html">Taib</a>
+        <a href="kyle.html">Zahin (Kyle)</a>
+        <a href="boy.html"><strong>All Cosmic Guys</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Swagilicious</summary>
+      <div class="std-mob-sub">
+        <a href="girl.html#member1">Fira (Talker)</a>
+        <a href="girl.html#member2">Sarveena (Power Girl)</a>
+        <a href="girl.html#member3">Mellyza (Media)</a>
+        <a href="girl.html#member4">Aliah (Sub Web Lead)</a>
+        <a href="girl.html"><strong>All Swagilicious</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Assignments</summary>
+      <div class="std-mob-sub">
+        <a href="assignment.html">All Assignments</a>
+        <a href="assignment.html?filter=web">DFT3013 &middot; Web Design</a>
+        <a href="assignment.html?filter=programming">DFC1023 &middot; Programming</a>
+        <a href="assignment.html?filter=database">DFC2043 &middot; Database Systems</a>
+        <a href="assignment.html?filter=database">DFC2013 &middot; Operating Systems</a>
+        <a href="assignment.html?filter=programming">DBM2023 &middot; Discrete Math</a>
+        <a href="index.html">Personal Biodata Portfolio</a>
+        <a href="https://klpowerx.github.io/myFirstPagee/" target="_blank" rel="noopener noreferrer">My First Web Page (GitHub)</a>
+        <a href="assignment.html"><strong>All Assignments</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Arcade</summary>
+      <div class="std-mob-sub">
+        <a href="mario.html">Super Cosmic Runner</a>
+        <a href="game.html">Cosmic Orb Catcher</a>
+        <a href="elden.html">Elden Cosmic: Boss Duel</a>
+        <a href="surfers.html">Cosmic Surfers</a>
+        <a href="volleyball.html">Cosmic Spike: Volleyball</a>
+        <a href="stardew.html">Cosmic Valley: Farm Sim</a>
+        <a href="hellokitty.html">Cosmic Kitty Cafe</a>
+        <a href="tangkap-buah/index.html">Tangkap Buah</a>
+        <a href="snake.html">Cosmic Snake</a>
+        <a href="memory.html">Cosmic Memory</a>
+        <a href="arcade.html"><strong>Open Arcade Hub</strong></a>
+      </div>
+    </details>
+  </nav>
+  <div class="std-progress-line" aria-hidden="true"></div>
+
+  <main class="container">
+
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <span>Cosmic Arcade</span>
+      </nav>
+      <h1 class="subpage-title">Choose Your Game</h1>
+      <p class="subpage-desc">
+        Pick from 10 playable mini games below, filter by vibe, or let the spinner choose your next round. High scores save automatically in your browser.
+      </p>
+
+      <div class="arcade-toolbar">
+        <div class="filter-bar" role="group" aria-label="Filter games by category">
+          <button type="button" class="filter-btn active" data-game-filter="all">All (10)</button>
+          <button type="button" class="filter-btn" data-game-filter="action">Action</button>
+          <button type="button" class="filter-btn" data-game-filter="arcade">Arcade</button>
+          <button type="button" class="filter-btn" data-game-filter="cozy">Cozy</button>
+        </div>
+
+        <div class="toolbar-actions">
+          <button type="button" id="sound-toggle" class="filter-btn" aria-pressed="false">Sound: Off</button>
+          <button type="button" id="spin-game-btn" class="action-btn">Surprise Me</button>
+        </div>
+      </div>
+
+      <p id="spin-result" class="spin-result-arcade" aria-live="polite"></p>
+    </div>
+
+    <div class="game-select-grid">
+
+      <!-- 1: Super Cosmic Runner -->
+      <article class="game-card" data-category="action">
+        <div class="game-card-banner runner-bg">
+          <div class="game-art" aria-hidden="true">&#x1F3C3;&#x1F344;&#x1F6A9;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Platformer · Action</span>
+              <h3>Super Cosmic Runner</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="mario-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Jump across floating platforms, bump mystery blocks for bonus coins, stomp red bugs, and reach the green flag pole!
+          </p>
+          <p class="controls-note">Controls: WASD / Arrow Keys + Space</p>
+          <a href="mario.html" class="action-btn play-link-btn">Play Super Cosmic Runner &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 2: Cosmic Orb Catcher -->
+      <article class="game-card" data-category="arcade">
+        <div class="game-card-banner catcher-bg">
+          <div class="game-art" aria-hidden="true">&#x1F7E2;&#x2B50;&#x1F41E;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Reflex · Arcade</span>
+              <h3>Cosmic Orb Catcher</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="orb-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Slide your catcher left and right to scoop up glowing orbs and golden stars while dodging incoming system bugs.
+          </p>
+          <p class="controls-note">Controls: Mouse / Touch / Arrow Keys</p>
+          <a href="game.html" class="action-btn play-link-btn">Play Cosmic Orb Catcher &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 3: Elden Cosmic -->
+      <article class="game-card" data-category="action">
+        <div class="game-card-banner elden-bg">
+          <div class="game-art" aria-hidden="true">&#x2694;&#xFE0F;&#x1F6E1;&#xFE0F;&#x1F525;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Boss Duel · Action</span>
+              <h3>Elden Cosmic</h3>
+            </div>
+            <span class="saved-score">Wins: <strong id="elden-wins" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Traverse the fog gate and duel Margit, The Cosmic Omen! Manage your stamina, time your dodge rolls, and heal with Crimson Flasks.
+          </p>
+          <p class="controls-note">Controls: WASD + J Attack + Shift Roll + R Heal</p>
+          <a href="elden.html" class="action-btn play-link-btn">Enter Fog Gate &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 4: Cosmic Surfers -->
+      <article class="game-card" data-category="action">
+        <div class="game-card-banner surfers-bg">
+          <div class="game-art" aria-hidden="true">&#x1F686;&#x1F6F9;&#x1F9F2;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Endless Runner · Action</span>
+              <h3>Cosmic Surfers</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="surfers-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Dash across 3 railway tracks in KL! Dodge oncoming MRT trains, jump or slide past barriers, ride Hoverboards, and grab Coin Magnets.
+          </p>
+          <p class="controls-note">Controls: WASD / Arrows / Swipe + E Hoverboard</p>
+          <a href="surfers.html" class="action-btn play-link-btn">Start Surfing &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 5: Cosmic Spike Volleyball -->
+      <article class="game-card" data-category="arcade">
+        <div class="game-card-banner volley-bg">
+          <div class="game-art" aria-hidden="true">&#x1F3D0;&#x26A1;&#x1F3C6;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Sports · Arcade</span>
+              <h3>Cosmic Spike: Volleyball</h3>
+            </div>
+            <span class="saved-score">Wins: <strong id="volley-wins" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Serve, leap, and spike your way to victory in a fast-paced court duel! Keep the rally alive and outscore your opponent.
+          </p>
+          <p class="controls-note">Controls: A/D or Arrows + Space / W to Jump</p>
+          <a href="volleyball.html" class="action-btn play-link-btn">Hit the Court &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 6: Cosmic Valley Farm Sim -->
+      <article class="game-card" data-category="cozy">
+        <div class="game-card-banner valley-bg">
+          <div class="game-art" aria-hidden="true">&#x1F33E;&#x1F353;&#x1F3E1;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Farm RPG · Cozy</span>
+              <h3>Cosmic Valley: Farm Sim</h3>
+            </div>
+            <span class="saved-score">Gold: <strong id="valley-gold" class="tabular">120g</strong></span>
+          </div>
+          <p>
+            Till soil plots, water your crops every morning, harvest turnips and strawberries for gold, and rest in your cottage between days.
+          </p>
+          <p class="controls-note">Controls: Click Tiles / WASD + Hotbar [1–5]</p>
+          <a href="stardew.html" class="action-btn play-link-btn">Enter Farm &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 7: Cosmic Kitty Cafe -->
+      <article class="game-card" data-category="cozy">
+        <div class="game-card-banner kitty-bg">
+          <div class="game-art" aria-hidden="true">&#x1F380;&#x1F370;&#x1F9CB;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Bakery Sim · Cozy</span>
+              <h3>Cosmic Kitty Cafe</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="kitty-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Run a cozy pastel bakery! Bake strawberry cakes, apple pies, and ribbon boba to serve visiting friends and earn Friendship Hearts.
+          </p>
+          <p class="controls-note">Controls: Click Stations &amp; Guests / Keys [1–3] + Space</p>
+          <a href="hellokitty.html" class="action-btn play-link-btn">Open Cafe &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 8: Tangkap Buah -->
+      <article class="game-card" data-category="arcade">
+        <div class="game-card-banner fruit-bg">
+          <div class="game-art" aria-hidden="true">&#x1F34E;&#x1F34C;&#x1F349;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Fruit Catcher · Arcade</span>
+              <h3>Tangkap Buah</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="fruits-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Catch falling apples, oranges, bananas, and watermelons in your basket while dodging bombs to protect all 3 lives!
+          </p>
+          <p class="controls-note">Controls: Mouse / Touch / Left &amp; Right Arrows</p>
+          <a href="tangkap-buah/index.html" class="action-btn play-link-btn">Play Tangkap Buah &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 9: Cosmic Snake -->
+      <article class="game-card" data-category="arcade">
+        <div class="game-card-banner snake-bg">
+          <div class="game-art" aria-hidden="true">&#x1F40D;&#x2728;&#x1F7E2;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Classic · Arcade</span>
+              <h3>Cosmic Snake</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="snake-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Guide a glowing starlight serpent to collect orbs and timed golden meteors! Switch between Wrap and Solid walls anytime.
+          </p>
+          <p class="controls-note">Controls: Arrows / WASD / Swipe / D-Pad</p>
+          <a href="snake.html" class="action-btn play-link-btn">Play Cosmic Snake &rarr;</a>
+        </div>
+      </article>
+
+      <!-- 10: Cosmic Memory -->
+      <article class="game-card" data-category="cozy">
+        <div class="game-card-banner memory-bg">
+          <div class="game-art" aria-hidden="true">&#x1F0CF;&#x1F680;&#x2B50;</div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-card-top">
+            <div>
+              <span class="game-meta">Card Puzzle · Cozy</span>
+              <h3>Cosmic Memory</h3>
+            </div>
+            <span class="saved-score">Best: <strong id="memory-best" class="tabular">0</strong></span>
+          </div>
+          <p>
+            Flip cards to match photos of Syahmi, The Cosmic Guys, Swagilicious, and PMKL! Chain combos for huge bonus scores.
+          </p>
+          <p class="controls-note">Controls: Tap / Click Cards</p>
+          <a href="memory.html" class="action-btn play-link-btn">Play Cosmic Memory &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+    <!-- Standardized Footer -->
+  <footer class="std-footer">
+    <div class="std-footer-inner">
+      <div class="std-footer-brand">
+        <strong>MY BIODATA</strong>
+        <p>Muhammad Syahmi Hakimi &middot; Politeknik METrO Kuala Lumpur</p>
+      </div>
+      <div class="std-footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">Cosmic Guys</a>
+        <a href="girl.html">Swagilicious</a>
+        <a href="assignment.html">Assignments</a>
+        <a href="arcade.html">Arcade</a>
+        <a href="#" class="std-back-top">&uarr; Top</a>
+      </div>
+    </div>
+    <div class="std-footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+  <div id="theme-toast" class="theme-toast" role="status" aria-live="polite"></div>
+
+    <script src="fun.js"></script>
+</body>
+</html>

@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Surfers - Endless Runner Mini Game</title>
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Sticky Frosted-Glass Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo-group">
+        <span class="brand-name">MY BIODATA</span>
+        <span class="brand-tagline">Personal Profile &amp; Portfolio</span>
+      </a>
+      <span class="divider">|</span>
+      <span class="country">Malaysia</span>
+      
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#details">Details</a>
+        <a href="education.html">Education</a>
+        
+        <!-- 1. The Cosmic Guys Mega Menu -->
+        <div class="mega-dropdown">
+          <a href="boy.html" class="mega-trigger">The Cosmic Guys</a>
+          <div class="mega-menu">
+            <div class="mega-menu-inner">
+              <a href="boy.html" class="mega-header">
+                <span>The Cosmic Guys</span>
+                <span class="circle-arrow">&rarr;</span>
+              </a>
+
+              <div class="mega-grid">
+                <a href="index.html#details" class="mega-item">
+                  <div class="mega-icon">01</div>
+                  <span>Syahmi (Web Lead)</span>
+                </a>
+                <a href="RayyanResume/rayyanResume.html" class="mega-item">
+                  <div class="mega-icon">02</div>
+                  <span>Rayyan (Strategist)</span>
+                </a>
+                <a href="luqman.html" class="mega-item">
+                  <div class="mega-icon">03</div>
+                  <span>Luqman (Egoist)</span>
+                </a>
+                <a href="AlifResume/myresumeIndex2.html" class="mega-item">
+                  <div class="mega-icon">04</div>
+                  <span>Alif 'Imran (Selective)</span>
+                </a>
+                <a href="muaz.html" class="mega-item">
+                  <div class="mega-icon">05</div>
+                  <span>Muaz (Creative)</span>
+                </a>
+                <a href="taib.html" class="mega-item">
+                  <div class="mega-icon">06</div>
+                  <span>Taib (Explorer)</span>
+                </a>
+                <a href="zaim.html" class="mega-item">
+                  <div class="mega-icon">07</div>
+                  <span>Zaim (All-Rounder)</span>
+                </a>
+              </div>
+
+              <a href="boy.html#hangouts" class="mega-footer-btn">
+                Student Life &amp; Hangout Traditions
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="girl.html">Swagilicious</a>
+
+        <!-- 2. Assignments Mega Menu -->
+        <div class="mega-dropdown">
+          <a href="assignments.html" class="mega-trigger">Assignments</a>
+          <div class="mega-menu">
+            <div class="mega-menu-inner">
+              <a href="assignments.html" class="mega-header">
+                <span>My Assignments</span>
+                <span class="circle-arrow">&rarr;</span>
+              </a>
+
+              <div class="mega-grid">
+                <a href="assignments.html?filter=web" class="mega-item">
+                  <div class="mega-icon">WEB</div>
+                  <span>DFT3013 • Web Design</span>
+                </a>
+                <a href="assignments.html?filter=programming" class="mega-item">
+                  <div class="mega-icon">C++</div>
+                  <span>DFC1023 • Programming</span>
+                </a>
+                <a href="assignments.html?filter=database" class="mega-item">
+                  <div class="mega-icon">SQL</div>
+                  <span>DFC2043 • Database Systems</span>
+                </a>
+                <a href="assignments.html?filter=database" class="mega-item">
+                  <div class="mega-icon">OS</div>
+                  <span>DFC2013 • Operating Systems</span>
+                </a>
+                <a href="assignments.html?filter=programming" class="mega-item">
+                  <div class="mega-icon">MTH</div>
+                  <span>DBM2023 • Discrete Math</span>
+                </a>
+                <a href="index.html" class="mega-item">
+                  <div class="mega-icon">P01</div>
+                  <span>Project: Biodata Portfolio</span>
+                </a>
+              </div>
+
+              <a href="assignments.html" class="mega-footer-btn">
+                View All Coursework &amp; Lab Projects
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Mini Games Mega Menu -->
+        <div class="mega-dropdown">
+          <a href="arcade.html" class="mega-trigger active-link">Mini Games</a>
+          <div class="mega-menu">
+            <div class="mega-menu-inner">
+              <a href="arcade.html" class="mega-header">
+                <span>Cosmic Arcade</span>
+                <span class="circle-arrow">&rarr;</span>
+              </a>
+
+              <div class="mega-grid">
+                <a href="mario.html" class="mega-item">
+                  <div class="mega-icon">01</div>
+                  <span>Super Cosmic Runner</span>
+                </a>
+                <a href="game.html" class="mega-item">
+                  <div class="mega-icon">02</div>
+                  <span>Cosmic Orb Catcher</span>
+                </a>
+                <a href="elden.html" class="mega-item">
+                  <div class="mega-icon">03</div>
+                  <span>Elden Cosmic: Boss Duel</span>
+                </a>
+                <a href="csgo.html" class="mega-item">
+                  <div class="mega-icon">04</div>
+                  <span>Cosmic Strike: GO (FPS)</span>
+                </a>
+                <a href="surfers.html" class="mega-item">
+                  <div class="mega-icon">05</div>
+                  <span>Cosmic Surfers (3-Lane)</span>
+                </a>
+              </div>
+
+              <a href="arcade.html" class="mega-footer-btn">
+                Open Full Game Selection Hub &amp; High Scores
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <span id="live-clock" class="live-clock"></span>
+      <button id="theme-btn" class="action-btn">Dark Mode</button>
+    </div>
+  </header>
+
+  <!-- Animated Green Accent Line -->
+  <div class="progress-line"></div>
+
+  <!-- Main Subway Surfers Style Container -->
+  <main class="container">
+    
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" style="justify-content: center; margin-bottom: 12px;">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="arcade.html">Cosmic Arcade</a>
+        <span class="sep">&rsaquo;</span>
+        <span>Cosmic Surfers</span>
+      </nav>
+      <h1 class="subpage-title" style="text-align: center;">COSMIC SURFERS</h1>
+      <p class="subpage-desc" style="text-align: center; margin: 0 auto 24px;">
+        <strong>A / D</strong> or <strong>&larr; / &rarr;</strong> Switch Lanes &bull; <strong>W / &uarr; / Space</strong> Jump &bull; <strong>S / &darr;</strong> Roll / Duck &bull; <strong>E / Shift</strong> Hoverboard Shield
+      </p>
+    </div>
+
+    <!-- Live Scoreboard -->
+    <div class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">DISTANCE SCORE</span>
+        <span id="score-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">HIGH SCORE</span>
+        <span id="highscore-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">COINS</span>
+        <span id="coins-val" class="score-num">0</span>
+      </div>
+    </div>
+
+    <!-- 3-Lane Railway Canvas Arena -->
+    <div class="game-arena">
+      <canvas id="surfersCanvas" width="840" height="480" style="cursor: default;"></canvas>
+
+      <!-- Start / Busted Overlay -->
+      <div id="game-overlay" class="game-overlay">
+        <h2 id="overlay-title" style="letter-spacing: 2px; color: #34d399;">KL SENTRAL COSMIC TRACKS</h2>
+        <p id="overlay-msg">Dash across 3 railway lanes, dodge oncoming MRT trains, jump or slide under barriers, and grab Coin Magnets!</p>
+        <button id="start-btn" class="action-btn start-game-btn">Start Surfing</button>
+      </div>
+    </div>
+
+    <!-- Controls & Power-Up Legend -->
+    <div class="game-legend">
+      <div class="legend-item"><span class="dot gold"></span> <strong>Gold Coins</strong>: +15 Score</div>
+      <div class="legend-item"><span class="dot green"></span> <strong>Coin Magnet</strong>: Pulls All Lanes</div>
+      <div class="legend-item"><span class="dot red"></span> <strong>E / Shift</strong>: Hoverboard Crash Shield</div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">MY BIODATA</span>
+        <p>Muhammad Syahmi Hakimi • Politeknik METrO Kuala Lumpur</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">The Cosmic Guys</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="arcade.html">Mini Games</a>
+        <a href="#" class="back-to-top">&uarr; Top</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Theme Switch Toast Pop-Up -->
+  <div id="theme-toast" class="theme-toast"></div>
+
+  <!-- Combined JavaScript (Theme, Clock & 3-Lane Endless Runner Engine) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.getElementById('theme-btn');
+      const liveClock = document.getElementById('live-clock');
+      const themeToast = document.getElementById('theme-toast');
+      let toastTimer;
+
+      // 1. Load Saved Theme
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+        if (themeBtn) themeBtn.textContent = 'Light Mode';
+      }
+
+      // 2. Dark Mode Toggle + Pop-Up Notification
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          document.body.classList.toggle('dark-mode');
+          const isDark = document.body.classList.contains('dark-mode');
+          themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+          localStorage.setItem('theme', isDark ? 'dark' : 'light');
+
+          if (themeToast) {
+            themeToast.textContent = isDark ? '🌙 Dark Mode Activated' : '☀️ Light Mode Activated';
+            themeToast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+              themeToast.classList.remove('show');
+            }, 2200);
+          }
+        });
+      }
+
+      // 3. Live Date & Clock
+      function updateClock() {
+        if (!liveClock) return;
+        const now = new Date();
+        const dateString = now.toLocaleDateString('en-MY', {
+          weekday: 'short',
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+        const timeString = now.toLocaleTimeString('en-MY', {
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+        liveClock.textContent = `${dateString} • ${timeString}`;
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      // 4. Fade-In Header Text
+      const fadeElements = document.querySelectorAll('.fade-text');
+      setTimeout(() => {
+        fadeElements.forEach((el) => el.classList.add('visible'));
+      }, 100);
+
+      // ==========================================
+      // 5. COSMIC SURFERS (3-LANE RUNNER ENGINE)
+      // ==========================================
+      const canvas = document.getElementById('surfersCanvas');
+      const ctx = canvas.getContext('2d');
+      const startBtn = document.getElementById('start-btn');
+      const overlay = document.getElementById('game-overlay');
+      const overlayTitle = document.getElementById('overlay-title');
+      const overlayMsg = document.getElementById('overlay-msg');
+      const scoreEl = document.getElementById('score-val');
+      const highScoreEl = document.getElementById('highscore-val');
+      const coinsEl = document.getElementById('coins-val');
+
+      let score = 0;
+      let highScore = Number(localStorage.getItem('surfersHighScore')) || 0;
+      let coinsCollected = 0;
+      let isPlaying = false;
+      let animationId;
+      let gameSpeed = 0.014;
+      let spawnCooldown = 0;
+      let tieOffset = 0;
+      let screenShake = 0;
+
+      highScoreEl.textContent = highScore;
+
+      // Perspective Projection Helpers (z = 0 is horizon, z = 1 is player line)
+      const horizonY = 145;
+      const playerZ = 0.88;
+
+      function project(lane, z) {
+        // lane: -1 (left), 0 (center), 1 (right)
+        const scale = 0.16 + z * 0.84;
+        const y = horizonY + Math.pow(z, 1.35) * (canvas.height - horizonY - 22);
+        const laneSpread = 165 * scale;
+        const x = canvas.width / 2 + lane * laneSpread;
+        return { x, y, scale };
+      }
+
+      // Surfer Player State
+      const surfer = {
+        lane: 0,           // -1, 0, 1
+        visualLane: 0,     // Smoothly interpolates between lanes
+        jumpY: 0,          // Height off ground
+        vy: 0,
+        grounded: true,
+        rollTimer: 0,      // > 0 when ducking/rolling under high barriers
+        magnetTimer: 0,    // > 0 when Coin Magnet active
+        hoverboard: false, // Crash protection shield
+        boardCooldown: 0,
+        runCycle: 0
+      };
+
+      let objects = []; // Trains, low barriers, high barriers, coins, magnets
+      let popups = [];
+
+      function resetRunner() {
+        score = 0;
+        coinsCollected = 0;
+        gameSpeed = 0.013;
+        spawnCooldown = 25;
+        objects = [];
+        popups = [];
+
+        surfer.lane = 0;
+        surfer.visualLane = 0;
+        surfer.jumpY = 0;
+        surfer.vy = 0;
+        surfer.grounded = true;
+        surfer.rollTimer = 0;
+        surfer.magnetTimer = 0;
+        surfer.hoverboard = false;
+        surfer.boardCooldown = 0;
+
+        scoreEl.textContent = '0';
+        coinsEl.textContent = '0';
+      }
+
+      function moveLeft() {
+        if (surfer.lane > -1) surfer.lane--;
+      }
+
+      function moveRight() {
+        if (surfer.lane < 1) surfer.lane++;
+      }
+
+      function doJump() {
+        if (surfer.grounded) {
+          surfer.vy = 14.5;
+          surfer.grounded = false;
+          surfer.rollTimer = 0; // Cancel roll into jump
+        }
+      }
+
+      function doRoll() {
+        if (!surfer.grounded) {
+          // Fast-drop slam to ground + roll!
+          surfer.vy = -18;
+        }
+        surfer.rollTimer = 36;
+      }
+
+      function activateHoverboard() {
+        if (!surfer.hoverboard && surfer.boardCooldown === 0) {
+          surfer.hoverboard = true;
+          surfer.boardCooldown = 240;
+          addPopup('HOVERBOARD ON!', canvas.width / 2, 340, '#34d399');
+        }
+      }
+
+      // Keyboard Controls
+      document.addEventListener('keydown', (e) => {
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(e.key) && isPlaying) {
+          e.preventDefault();
+        }
+        if (!isPlaying) return;
+
+        if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') moveLeft();
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') moveRight();
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W' || e.key === ' ') doJump();
+        if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') doRoll();
+        if (e.key === 'e' || e.key === 'E' || e.key === 'Shift') activateHoverboard();
+      });
+
+      // Touch Swipe Controls for Mobile/Trackpad
+      let touchStartX = 0;
+      let touchStartY = 0;
+      canvas.addEventListener('touchstart', (e) => {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      canvas.addEventListener('touchend', (e) => {
+        if (!isPlaying) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > Math.abs(dy)) {
+          if (dx > 25) moveRight();
+          else if (dx < -25) moveLeft();
+        } else {
+          if (dy < -25) doJump();
+          else if (dy > 25) doRoll();
+        }
+      }, { passive: true });
+
+      function addPopup(text, x, y, color = '#fbbf24') {
+        popups.push({ text, x, y, color, life: 42 });
+      }
+
+      function spawnWavePattern() {
+        const lanes = [-1, 0, 1];
+        // Pick 1 or 2 lanes for obstacles so at least 1 lane is ALWAYS passable!
+        const shuffled = lanes.sort(() => Math.random() - 0.5);
+        const obstacleCount = Math.random() < 0.45 ? 2 : 1;
+
+        for (let i = 0; i < obstacleCount; i++) {
+          const lane = shuffled[i];
+          const roll = Math.random();
+          if (roll < 0.45) {
+            // Oncoming MRT Train
+            objects.push({
+              type: 'train',
+              lane: lane,
+              z: 0.02,
+              length: 0.22,
+              speedMult: 1.35
+            });
+          } else if (roll < 0.75) {
+            // Low Red/White Barrier (Jump over!)
+            objects.push({
+              type: 'low_barrier',
+              lane: lane,
+              z: 0.02,
+              length: 0.04,
+              speedMult: 1.0
+            });
+          } else {
+            // High Overhead Barrier (Roll/Duck under!)
+            objects.push({
+              type: 'high_barrier',
+              lane: lane,
+              z: 0.02,
+              length: 0.04,
+              speedMult: 1.0
+            });
+          }
+        }
+
+        // Spawn a trail of 4 Gold Coins (or a Magnet) in the safe lane
+        const safeLane = shuffled[obstacleCount];
+        for (let c = 0; c < 4; c++) {
+          objects.push({
+            type: c === 3 && Math.random() < 0.14 ? 'magnet' : 'coin',
+            lane: safeLane,
+            z: 0.02 - c * 0.055,
+            length: 0.02,
+            speedMult: 1.0,
+            collected: false
+          });
+        }
+      }
+
+      function endGame() {
+        isPlaying = false;
+        cancelAnimationFrame(animationId);
+
+        const finalScore = Math.floor(score);
+        if (finalScore > highScore) {
+          highScore = finalScore;
+          highScoreEl.textContent = highScore;
+          localStorage.setItem('surfersHighScore', highScore);
+          overlayTitle.textContent = 'NEW HIGH SCORE!';
+          overlayTitle.style.color = '#fbbf24';
+        } else {
+          overlayTitle.textContent = 'BUSTED ON THE TRACKS!';
+          overlayTitle.style.color = '#ef4444';
+        }
+
+        overlayMsg.textContent = `Score: ${finalScore} pts • Coins Collected: ${coinsCollected}`;
+        startBtn.textContent = 'Surf Again';
+        overlay.classList.remove('hidden');
+      }
+
+      function update() {
+        if (!isPlaying) return;
+
+        // Increase speed & distance score gradually
+        gameSpeed = Math.min(0.028, gameSpeed + 0.0000035);
+        score += gameSpeed * 42;
+        scoreEl.textContent = Math.floor(score);
+
+        tieOffset = (tieOffset + gameSpeed * 18) % 1;
+        if (screenShake > 0) screenShake--;
+        if (surfer.boardCooldown > 0) surfer.boardCooldown--;
+        if (surfer.magnetTimer > 0) surfer.magnetTimer--;
+
+        // Smooth lane switching interpolation
+        surfer.visualLane += (surfer.lane - surfer.visualLane) * 0.24;
+        surfer.runCycle += 0.25;
+
+        // Jump & Gravity Physics
+        if (!surfer.grounded || surfer.jumpY > 0) {
+          surfer.jumpY += surfer.vy;
+          surfer.vy -= 1.05;
+          if (surfer.jumpY <= 0) {
+            surfer.jumpY = 0;
+            surfer.vy = 0;
+            surfer.grounded = true;
+          }
+        }
+
+        if (surfer.rollTimer > 0) surfer.rollTimer--;
+
+        // Spawn Obstacle & Coin Waves
+        spawnCooldown--;
+        if (spawnCooldown <= 0) {
+          spawnWavePattern();
+          spawnCooldown = Math.max(36, Math.floor(0.75 / gameSpeed));
+        }
+
+        // Update Objects & Check Collisions
+        for (let i = objects.length - 1; i >= 0; i--) {
+          const obj = objects[i];
+          obj.z += gameSpeed * obj.speedMult;
+
+          // Coin Magnet pulls coins into player's lane when close
+          if ((obj.type === 'coin' || obj.type === 'magnet') && !obj.collected && surfer.magnetTimer > 0 && obj.z > 0.35) {
+            obj.lane += (surfer.lane - obj.lane) * 0.18;
+          }
+
+          const zFront = obj.z;
+          const zBack = obj.z - obj.length;
+
+          // Check interaction at player's Z depth
+          if (zFront >= playerZ - 0.03 && zBack <= playerZ + 0.03) {
+            const sameLane = Math.abs(obj.lane - surfer.visualLane) < 0.42;
+
+            if (sameLane) {
+              if (obj.type === 'coin' && !obj.collected) {
+                obj.collected = true;
+                coinsCollected++;
+                score += 15;
+                coinsEl.textContent = coinsCollected;
+                const p = project(surfer.visualLane, playerZ);
+                addPopup('+15', p.x, p.y - 65, '#fbbf24');
+              } else if (obj.type === 'magnet' && !obj.collected) {
+                obj.collected = true;
+                surfer.magnetTimer = 420; // 7 seconds of coin magnet
+                const p = project(surfer.visualLane, playerZ);
+                addPopup('MAGNET!', p.x, p.y - 75, '#34d399');
+              } else if (obj.type === 'train' || obj.type === 'low_barrier' || obj.type === 'high_barrier') {
+                // Check if player dodged via Jump or Roll
+                const clearedLow = obj.type === 'low_barrier' && surfer.jumpY > 36;
+                const clearedHigh = obj.type === 'high_barrier' && surfer.rollTimer > 0;
+                const clearedTrain = obj.type === 'train' && surfer.jumpY > 82;
+
+                if (!clearedLow && !clearedHigh && !clearedTrain) {
+                  if (surfer.hoverboard) {
+                    // Hoverboard absorbs the crash!
+                    surfer.hoverboard = false;
+                    screenShake = 12;
+                    objects.splice(i, 1);
+                    addPopup('SHIELD SAVED!', canvas.width / 2, 320, '#38bdf8');
+                    continue;
+                  } else {
+                    screenShake = 14;
+                    endGame();
+                    return;
+                  }
+                }
+              }
+            }
+          }
+
+          // Remove objects that passed behind camera
+          if (zBack > 1.25) {
+            objects.splice(i, 1);
+          }
+        }
+
+        // Update Floating Popups
+        for (let i = popups.length - 1; i >= 0; i--) {
+          popups[i].y -= 1.1;
+          popups[i].life--;
+          if (popups[i].life <= 0) popups.splice(i, 1);
+        }
+
+        draw();
+        animationId = requestAnimationFrame(update);
+      }
+
+      function draw() {
+        const isDark = document.body.classList.contains('dark-mode');
+        const w = canvas.width;
+        const h = canvas.height;
+
+        ctx.save();
+        if (screenShake > 0) {
+          ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
+        }
+
+        // 1. Sky & KL Skyline Horizon
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+        if (isDark) {
+          skyGrad.addColorStop(0, '#090d16');
+          skyGrad.addColorStop(1, '#1e293b');
+        } else {
+          skyGrad.addColorStop(0, '#0284c7');
+          skyGrad.addColorStop(1, '#bae6fd');
+        }
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, w, horizonY);
+
+        // City Buildings Silhouette along Horizon
+        ctx.fillStyle = isDark ? '#0f172a' : '#64748b';
+        const buildings = [
+          { x: 60, w: 55, h: 75 },
+          { x: 130, w: 45, h: 55 },
+          { x: 210, w: 65, h: 90 },
+          { x: 380, w: 35, h: 110 }, // Twin Tower 1
+          { x: 425, w: 35, h: 110 }, // Twin Tower 2
+          { x: 560, w: 60, h: 80 },
+          { x: 650, w: 50, h: 60 },
+          { x: 720, w: 70, h: 85 }
+        ];
+        buildings.forEach((b) => {
+          ctx.fillRect(b.x, horizonY - b.h, b.w, b.h);
+        });
+        // Skybridge between twin towers
+        ctx.fillRect(415, horizonY - 62, 10, 8);
+
+        // 2. Railway Gravel Ground
+        ctx.fillStyle = isDark ? '#1e293b' : '#cbd5e1';
+        ctx.fillRect(0, horizonY, w, h - horizonY);
+
+        // 3. Three Perspective Railway Tracks & Wooden Sleepers
+        for (let lane = -1; lane <= 1; lane++) {
+          const far = project(lane, 0);
+          const near = project(lane, 1.15);
+
+          // Track Bed
+          ctx.fillStyle = isDark ? 'rgba(15, 23, 42, 0.55)' : 'rgba(148, 163, 184, 0.45)';
+          ctx.beginPath();
+          ctx.moveTo(far.x - 14, far.y);
+          ctx.lineTo(far.x + 14, far.y);
+          ctx.lineTo(near.x + 76, near.y);
+          ctx.lineTo(near.x - 76, near.y);
+          ctx.closePath();
+          ctx.fill();
+
+          // Moving Wooden Ties
+          for (let t = 0; t < 16; t++) {
+            const z = (t + tieOffset) / 16;
+            const p = project(lane, z);
+            const tieW = 110 * p.scale;
+            const tieH = Math.max(2, 6 * p.scale);
+            ctx.fillStyle = isDark ? '#334155' : '#78350f';
+            ctx.fillRect(p.x - tieW / 2, p.y - tieH / 2, tieW, tieH);
+          }
+
+          // Steel Rails
+          ctx.strokeStyle = isDark ? '#64748b' : '#475569';
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(far.x - 9, far.y);
+          ctx.lineTo(near.x - 52, near.y);
+          ctx.moveTo(far.x + 9, far.y);
+          ctx.lineTo(near.x + 52, near.y);
+          ctx.stroke();
+        }
+
+        // 4. Sort & Render All Obstacles, Trains & Coins Back-to-Front
+        const sortedObjects = [...objects].sort((a, b) => a.z - b.z);
+
+        sortedObjects.forEach((obj) => {
+          if (obj.collected || obj.z < 0) return;
+
+          if (obj.type === 'coin') {
+            const p = project(obj.lane, obj.z);
+            const r = 16 * p.scale;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y - 24 * p.scale, r, 0, Math.PI * 2);
+            ctx.fillStyle = '#fbbf24';
+            ctx.fill();
+            ctx.strokeStyle = '#d97706';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          } else if (obj.type === 'magnet') {
+            const p = project(obj.lane, obj.z);
+            const r = 20 * p.scale;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y - 28 * p.scale, r, 0, Math.PI * 2);
+            ctx.fillStyle = '#009c49';
+            ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            ctx.font = `bold ${Math.max(10, Math.floor(16 * p.scale))}px Segoe UI`;
+            ctx.textAlign = 'center';
+            ctx.fillText('U', p.x, p.y - 22 * p.scale);
+          } else if (obj.type === 'low_barrier') {
+            const p = project(obj.lane, obj.z);
+            const bw = 122 * p.scale;
+            const bh = 38 * p.scale;
+            // Posts
+            ctx.fillStyle = '#334155';
+            ctx.fillRect(p.x - bw * 0.42, p.y - bh, 8 * p.scale, bh);
+            ctx.fillRect(p.x + bw * 0.34, p.y - bh, 8 * p.scale, bh);
+            // Red/White Striped Crossbar
+            ctx.fillStyle = '#ef4444';
+            ctx.fillRect(p.x - bw / 2, p.y - bh, bw, 16 * p.scale);
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(p.x - bw * 0.25, p.y - bh, bw * 0.5, 16 * p.scale);
+          } else if (obj.type === 'high_barrier') {
+            const p = project(obj.lane, obj.z);
+            const bw = 126 * p.scale;
+            const totalH = 95 * p.scale;
+            // Tall Side Posts
+            ctx.fillStyle = '#334155';
+            ctx.fillRect(p.x - bw * 0.45, p.y - totalH, 8 * p.scale, totalH);
+            ctx.fillRect(p.x + bw * 0.37, p.y - totalH, 8 * p.scale, totalH);
+            // High Overhead Sign (Roll under!)
+            ctx.fillStyle = '#f59e0b';
+            ctx.fillRect(p.x - bw / 2, p.y - totalH, bw, 46 * p.scale);
+            ctx.fillStyle = '#111827';
+            ctx.font = `bold ${Math.max(8, Math.floor(13 * p.scale))}px Segoe UI`;
+            ctx.textAlign = 'center';
+            ctx.fillText('DUCK / ROLL', p.x, p.y - totalH + 28 * p.scale);
+          } else if (obj.type === 'train') {
+            const front = project(obj.lane, Math.min(1.15, obj.z));
+            const back = project(obj.lane, Math.max(0.01, obj.z - obj.length));
+
+            const fw = 128 * front.scale;
+            const fh = 108 * front.scale;
+            const bw = 128 * back.scale;
+            const bh = 108 * back.scale;
+
+            // Train Roof Perspective Polygon
+            ctx.fillStyle = '#047857';
+            ctx.beginPath();
+            ctx.moveTo(back.x - bw / 2, back.y - bh);
+            ctx.lineTo(back.x + bw / 2, back.y - bh);
+            ctx.lineTo(front.x + fw / 2, front.y - fh);
+            ctx.lineTo(front.x - fw / 2, front.y - fh);
+            ctx.closePath();
+            ctx.fill();
+
+            // Train Side Body
+            ctx.fillStyle = '#065f46';
+            ctx.beginPath();
+            ctx.moveTo(back.x - bw / 2, back.y - bh);
+            ctx.lineTo(front.x - fw / 2, front.y - fh);
+            ctx.lineTo(front.x - fw / 2, front.y);
+            ctx.lineTo(back.x - bw / 2, back.y);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.moveTo(back.x + bw / 2, back.y - bh);
+            ctx.lineTo(front.x + fw / 2, front.y - fh);
+            ctx.lineTo(front.x + fw / 2, front.y);
+            ctx.lineTo(back.x + bw / 2, back.y);
+            ctx.closePath();
+            ctx.fill();
+
+            // Train Front Face (MRT Green & White Livery)
+            ctx.fillStyle = '#009c49';
+            ctx.beginPath();
+            ctx.roundRect(front.x - fw / 2, front.y - fh, fw, fh, 8 * front.scale);
+            ctx.fill();
+
+            // Front Windshield
+            ctx.fillStyle = '#0f172a';
+            ctx.fillRect(front.x - fw * 0.38, front.y - fh * 0.82, fw * 0.76, fh * 0.34);
+
+            // Glowing Headlights
+            ctx.fillStyle = '#fef08a';
+            ctx.beginPath();
+            ctx.arc(front.x - fw * 0.3, front.y - fh * 0.22, 7 * front.scale, 0, Math.PI * 2);
+            ctx.arc(front.x + fw * 0.3, front.y - fh * 0.22, 7 * front.scale, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        });
+
+        // 5. Draw Surfer Character at Player Line
+        const sp = project(surfer.visualLane, playerZ);
+        const charY = sp.y - surfer.jumpY;
+        const isRolling = surfer.rollTimer > 0;
+        const charW = isRolling ? 48 : 38;
+        const charH = isRolling ? 34 : 68;
+
+        // Ground Drop Shadow
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.32)';
+        ctx.beginPath();
+        ctx.ellipse(sp.x, sp.y + 4, 24, 7, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Active Hoverboard Shield Under Feet
+        if (surfer.hoverboard) {
+          ctx.fillStyle = '#38bdf8';
+          ctx.shadowColor = '#38bdf8';
+          ctx.shadowBlur = 14;
+          ctx.beginPath();
+          ctx.roundRect(sp.x - 32, charY - 8, 64, 10, 6);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+
+        // Surfer Body / Hoodie
+        ctx.fillStyle = '#009c49';
+        ctx.beginPath();
+        ctx.roundRect(sp.x - charW / 2, charY - charH, charW, charH, 10);
+        ctx.fill();
+
+        // Backpack & Red Cap
+        if (!isRolling) {
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(sp.x - 14, charY - charH + 18, 28, 24);
+          ctx.fillStyle = '#ef4444';
+          ctx.fillRect(sp.x - 15, charY - charH - 4, 30, 10);
+        }
+
+        // 6. Active Power-Up Status Pills on Canvas
+        if (surfer.magnetTimer > 0) {
+          ctx.fillStyle = '#009c49';
+          ctx.font = 'bold 13px Segoe UI';
+          ctx.textAlign = 'left';
+          ctx.fillText(`🧲 MAGNET ACTIVE: ${(surfer.magnetTimer / 60).toFixed(1)}s`, 20, 32);
+        }
+        if (surfer.hoverboard) {
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 13px Segoe UI';
+          ctx.textAlign = 'right';
+          ctx.fillText('🛹 HOVERBOARD SHIELD READY', w - 20, 32);
+        }
+
+        // Floating Score Popups
+        popups.forEach((pop) => {
+          ctx.fillStyle = pop.color;
+          ctx.font = 'bold 16px Segoe UI';
+          ctx.textAlign = 'center';
+          ctx.fillText(pop.text, pop.x, pop.y);
+        });
+
+        ctx.restore();
+      }
+
+      function startGame() {
+        resetRunner();
+        overlay.classList.add('hidden');
+        isPlaying = true;
+        update();
+      }
+
+      startBtn.addEventListener('click', startGame);
+    });
+  </script>
+
+</body>
+</html>

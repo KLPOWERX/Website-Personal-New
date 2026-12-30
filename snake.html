@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Snake - Arcade Mini Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="styles7.css">
+</head>
+<body>
+
+  <!-- Standardized 3-Zone Top Navigation Bar with Dropdowns -->
+  <header class="std-navbar">
+    <div class="std-nav-left">
+      <a href="index.html" class="std-brand">MY BIODATA</a>
+      <nav class="std-nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <div class="std-dropdown">
+          <a href="boy.html" class="std-drop-trigger">Cosmic Guys <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="boy.html" class="std-drop-header">
+                <span>Cosmic Guys</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="index.html#details" class="std-drop-item"><span class="std-drop-icon">01</span><span>Syahmi (Web Lead)</span></a>
+            <a href="RayyanResume/rayyanResume.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Rayyan (Strategist)</span></a>
+            <a href="luqmanResume/New1.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Luqman (Egoist)</span></a>
+            <a href="boy.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Alif 'Imran (Selective)</span></a>
+            <a href="muaz.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Muaz</span></a>
+            <a href="taib.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Taib</span></a>
+            <a href="kyle.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Zahin (Kyle)</span></a>
+              </div>
+              <a href="boy.html" class="std-drop-footer">View All 7 Members of The Cosmic Guys</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="girl.html" class="std-drop-trigger">Swagilicious <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="girl.html" class="std-drop-header">
+                <span>Swagilicious</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="girl.html#member1" class="std-drop-item"><span class="std-drop-icon">01</span><span>Fira (Talker)</span></a>
+            <a href="girl.html#member2" class="std-drop-item"><span class="std-drop-icon">02</span><span>Sarveena (Power Girl)</span></a>
+            <a href="girl.html#member3" class="std-drop-item"><span class="std-drop-icon">03</span><span>Mellyza (Media)</span></a>
+            <a href="girl.html#member4" class="std-drop-item"><span class="std-drop-icon">04</span><span>Aliah (Sub Web Lead)</span></a>
+              </div>
+              <a href="girl.html" class="std-drop-footer">Meet the Swagilicious Crew</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="assignment.html" class="std-drop-trigger">Assignments <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="assignment.html" class="std-drop-header">
+                <span>Assignments</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="assignment.html" class="std-drop-item"><span class="std-drop-icon">ALL</span><span>All Assignments</span></a>
+            <a href="assignment.html?filter=web" class="std-drop-item"><span class="std-drop-icon">WEB</span><span>DFT3013 &middot; Web Design</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">C++</span><span>DFC1023 &middot; Programming</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">SQL</span><span>DFC2043 &middot; Database Systems</span></a>
+            <a href="assignment.html?filter=database" class="std-drop-item"><span class="std-drop-icon">OS</span><span>DFC2013 &middot; Operating Systems</span></a>
+            <a href="assignment.html?filter=programming" class="std-drop-item"><span class="std-drop-icon">MTH</span><span>DBM2023 &middot; Discrete Math</span></a>
+            <a href="index.html" class="std-drop-item"><span class="std-drop-icon">P01</span><span>Personal Biodata Portfolio</span></a>
+            <a href="https://klpowerx.github.io/myFirstPagee/" class="std-drop-item" target="_blank" rel="noopener noreferrer"><span class="std-drop-icon">EXT</span><span>My First Web Page (GitHub)</span></a>
+              </div>
+              <a href="assignment.html" class="std-drop-footer">View All Coursework &amp; Lab Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="std-dropdown">
+          <a href="arcade.html" class="std-drop-trigger std-active">Arcade <span class="std-caret" aria-hidden="true">&#9662;</span></a>
+          <div class="std-drop-panel">
+            <div class="std-drop-inner">
+              <a href="arcade.html" class="std-drop-header">
+                <span>Arcade</span>
+                <span class="std-drop-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="std-drop-grid">
+            <a href="mario.html" class="std-drop-item"><span class="std-drop-icon">01</span><span>Super Cosmic Runner</span></a>
+            <a href="game.html" class="std-drop-item"><span class="std-drop-icon">02</span><span>Cosmic Orb Catcher</span></a>
+            <a href="elden.html" class="std-drop-item"><span class="std-drop-icon">03</span><span>Elden Cosmic: Boss Duel</span></a>
+            <a href="surfers.html" class="std-drop-item"><span class="std-drop-icon">04</span><span>Cosmic Surfers</span></a>
+            <a href="volleyball.html" class="std-drop-item"><span class="std-drop-icon">05</span><span>Cosmic Spike: Volleyball</span></a>
+            <a href="stardew.html" class="std-drop-item"><span class="std-drop-icon">06</span><span>Cosmic Valley: Farm Sim</span></a>
+            <a href="hellokitty.html" class="std-drop-item"><span class="std-drop-icon">07</span><span>Cosmic Kitty Cafe</span></a>
+            <a href="tangkap-buah/index.html" class="std-drop-item"><span class="std-drop-icon">08</span><span>Tangkap Buah</span></a>
+            <a href="snake.html" class="std-drop-item"><span class="std-drop-icon">09</span><span>Cosmic Snake</span></a>
+            <a href="memory.html" class="std-drop-item"><span class="std-drop-icon">10</span><span>Cosmic Memory</span></a>
+              </div>
+              <a href="arcade.html" class="std-drop-footer">Open Full Arcade Hub &amp; High Scores</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="std-nav-right">
+      <span id="live-clock" class="std-clock" aria-live="off"></span>
+      <button type="button" class="std-menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      <button id="theme-btn" class="std-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+  <nav class="std-mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <details class="std-mob-group">
+      <summary>Cosmic Guys</summary>
+      <div class="std-mob-sub">
+        <a href="index.html#details">Syahmi (Web Lead)</a>
+        <a href="RayyanResume/rayyanResume.html">Rayyan (Strategist)</a>
+        <a href="luqmanResume/New1.html">Luqman (Egoist)</a>
+        <a href="boy.html#member4">Alif 'Imran (Selective)</a>
+        <a href="muaz.html">Muaz</a>
+        <a href="taib.html">Taib</a>
+        <a href="kyle.html">Zahin (Kyle)</a>
+        <a href="boy.html"><strong>All Cosmic Guys</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Swagilicious</summary>
+      <div class="std-mob-sub">
+        <a href="girl.html#member1">Fira (Talker)</a>
+        <a href="girl.html#member2">Sarveena (Power Girl)</a>
+        <a href="girl.html#member3">Mellyza (Media)</a>
+        <a href="girl.html#member4">Aliah (Sub Web Lead)</a>
+        <a href="girl.html"><strong>All Swagilicious</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Assignments</summary>
+      <div class="std-mob-sub">
+        <a href="assignment.html">All Assignments</a>
+        <a href="assignment.html?filter=web">DFT3013 &middot; Web Design</a>
+        <a href="assignment.html?filter=programming">DFC1023 &middot; Programming</a>
+        <a href="assignment.html?filter=database">DFC2043 &middot; Database Systems</a>
+        <a href="assignment.html?filter=database">DFC2013 &middot; Operating Systems</a>
+        <a href="assignment.html?filter=programming">DBM2023 &middot; Discrete Math</a>
+        <a href="index.html">Personal Biodata Portfolio</a>
+        <a href="https://klpowerx.github.io/myFirstPagee/" target="_blank" rel="noopener noreferrer">My First Web Page (GitHub)</a>
+        <a href="assignment.html"><strong>All Assignments</strong></a>
+      </div>
+    </details>
+    <details class="std-mob-group">
+      <summary>Arcade</summary>
+      <div class="std-mob-sub">
+        <a href="mario.html">Super Cosmic Runner</a>
+        <a href="game.html">Cosmic Orb Catcher</a>
+        <a href="elden.html">Elden Cosmic: Boss Duel</a>
+        <a href="surfers.html">Cosmic Surfers</a>
+        <a href="volleyball.html">Cosmic Spike: Volleyball</a>
+        <a href="stardew.html">Cosmic Valley: Farm Sim</a>
+        <a href="hellokitty.html">Cosmic Kitty Cafe</a>
+        <a href="tangkap-buah/index.html">Tangkap Buah</a>
+        <a href="snake.html">Cosmic Snake</a>
+        <a href="memory.html">Cosmic Memory</a>
+        <a href="arcade.html"><strong>Open Arcade Hub</strong></a>
+      </div>
+    </details>
+  </nav>
+  <div class="std-progress-line" aria-hidden="true"></div>
+
+  <main class="container">
+    <div class="game-header fade-text">
+      <nav class="breadcrumb" style="justify-content: center; margin-bottom: 12px;" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="arcade.html">Cosmic Arcade</a>
+        <span class="sep">&rsaquo;</span>
+        <span>Cosmic Snake</span>
+      </nav>
+      <h1 class="subpage-title" style="text-align: center;">COSMIC SNAKE</h1>
+      <p class="subpage-desc" style="text-align: center; margin: 0 auto 20px;">
+        Guide your starlight serpent to gobble glowing orbs (+10) and rare golden meteors (+30) before they fade. Use <strong>Arrow Keys / WASD</strong>, swipe the board, or tap the pad below!
+      </p>
+
+      <div class="mini-toolbar">
+        <button type="button" id="wall-mode-btn" class="filter-btn active" aria-pressed="true">Walls: Wrap</button>
+        <button type="button" id="pause-btn" class="filter-btn" disabled>Pause</button>
+        <a href="arcade.html" class="filter-btn" style="text-decoration: none;">&larr; All Games</a>
+      </div>
+    </div>
+
+    <div class="scoreboard snake-board-wrap">
+      <div class="score-box">
+        <span class="score-label">SCORE</span>
+        <span id="score-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">HIGH SCORE</span>
+        <span id="highscore-val" class="score-num">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">SPEED LVL</span>
+        <span id="level-val" class="score-num">1</span>
+      </div>
+    </div>
+
+    <div class="game-arena snake-arena">
+      <canvas id="snakeCanvas" width="600" height="600" aria-label="Cosmic Snake game board"></canvas>
+
+      <div id="game-overlay" class="game-overlay">
+        <h2 id="overlay-title">Ready to Slither?</h2>
+        <p id="overlay-msg">Eat green orbs (+10) &amp; golden stars (+30). Don't bite your tail!</p>
+        <button id="start-btn" type="button" class="action-btn start-game-btn">Start Game</button>
+      </div>
+    </div>
+
+    <!-- Touch-friendly D-Pad for Mobile & Tablet Players -->
+    <div class="dpad" aria-label="Directional controls">
+      <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="Move up">&#9650;</button>
+      <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="Move left">&#9664;</button>
+      <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="Move down">&#9660;</button>
+      <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="Move right">&#9654;</button>
+    </div>
+
+    <div class="game-legend">
+      <div class="legend-item"><span class="dot green"></span> Star Orb: <strong>+10 pts</strong></div>
+      <div class="legend-item"><span class="dot gold"></span> Golden Meteor: <strong>+30 pts</strong> (timed)</div>
+      <div class="legend-item"><span class="dot red"></span> Pause: <strong>P / Space</strong></div>
+    </div>
+  </main>
+
+  <footer class="std-footer">
+    <div class="std-footer-inner">
+      <div class="std-footer-brand">
+        <strong>MY BIODATA</strong>
+        <p>Muhammad Syahmi Hakimi &middot; Politeknik METrO Kuala Lumpur</p>
+      </div>
+      <div class="std-footer-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="boy.html">Cosmic Guys</a>
+        <a href="girl.html">Swagilicious</a>
+        <a href="assignment.html">Assignments</a>
+        <a href="arcade.html">Arcade</a>
+        <a href="#" class="std-back-top">&uarr; Top</a>
+      </div>
+    </div>
+    <div class="std-footer-bottom">
+      <p>&copy; 2026 Muhammad Syahmi Hakimi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+  <div id="theme-toast" class="theme-toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const canvas = document.getElementById('snakeCanvas');
+      const ctx = canvas.getContext('2d');
+      const scoreEl = document.getElementById('score-val');
+      const highScoreEl = document.getElementById('highscore-val');
+      const levelEl = document.getElementById('level-val');
+      const overlay = document.getElementById('game-overlay');
+      const overlayTitle = document.getElementById('overlay-title');
+      const overlayMsg = document.getElementById('overlay-msg');
+      const startBtn = document.getElementById('start-btn');
+      const pauseBtn = document.getElementById('pause-btn');
+      const wallModeBtn = document.getElementById('wall-mode-btn');
+
+      const GRID = 20;
+      const TILE = canvas.width / GRID;
+      const STORE_KEY = 'cosmicSnakeBest';
+
+      let bestScore = Number(localStorage.getItem(STORE_KEY)) || 0;
+      highScoreEl.textContent = bestScore;
+
+      let wrapWalls = true;
+      let snake = [];
+      let dir = { x: 1, y: 0 };
+      let nextDir = { x: 1, y: 0 };
+      let dirQueue = [];
+      let food = { x: 14, y: 10 };
+      let bonus = null;
+      let particles = [];
+      let stars = [];
+      let score = 0;
+      let level = 1;
+      let running = false;
+      let paused = false;
+      let loopTimer = null;
+      let animFrame = null;
+      let audioCtx = null;
+
+      // Ambient starfield
+      for (let i = 0; i < 42; i++) {
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.6 + 0.5,
+          a: Math.random() * 0.5 + 0.25
+        });
+      }
+
+      const playBeep = (freq, dur = 0.08, type = 'triangle', endFreq = null) => {
+        if (localStorage.getItem('funSound') !== 'on') return;
+        try {
+          audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = type;
+          const now = audioCtx.currentTime;
+          osc.frequency.setValueAtTime(freq, now);
+          if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, now + dur);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + dur);
+        } catch {
+          // Ignore audio errors
+        }
+      };
+
+      const spawnParticles = (gx, gy, color, count = 12) => {
+        const cx = gx * TILE + TILE / 2;
+        const cy = gy * TILE + TILE / 2;
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 3.2 + 1.1;
+          particles.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life: 1,
+            color,
+            r: Math.random() * 3.5 + 2
+          });
+        }
+      };
+
+      const randomFreeCell = () => {
+        let cell;
+        let tries = 0;
+        do {
+          cell = {
+            x: Math.floor(Math.random() * GRID),
+            y: Math.floor(Math.random() * GRID)
+          };
+          tries++;
+        } while (
+          tries < 300 &&
+          (snake.some((s) => s.x === cell.x && s.y === cell.y) ||
+            (bonus && bonus.x === cell.x && bonus.y === cell.y) ||
+            (food && food.x === cell.x && food.y === cell.y))
+        );
+        return cell;
+      };
+
+      const getStepMs = () => Math.max(72, 152 - (level - 1) * 10);
+
+      const scheduleNextTick = () => {
+        clearTimeout(loopTimer);
+        if (!running || paused) return;
+        loopTimer = setTimeout(() => {
+          step();
+          scheduleNextTick();
+        }, getStepMs());
+      };
+
+      const updateHud = () => {
+        scoreEl.textContent = score;
+        highScoreEl.textContent = bestScore;
+        levelEl.textContent = level;
+      };
+
+      const resetGame = () => {
+        snake = [
+          { x: 6, y: 10 },
+          { x: 5, y: 10 },
+          { x: 4, y: 10 }
+        ];
+        dir = { x: 1, y: 0 };
+        nextDir = { x: 1, y: 0 };
+        dirQueue = [];
+        bonus = null;
+        particles = [];
+        score = 0;
+        level = 1;
+        food = randomFreeCell();
+        paused = false;
+        updateHud();
+      };
+
+      const gameOver = () => {
+        running = false;
+        paused = false;
+        clearTimeout(loopTimer);
+        pauseBtn.disabled = true;
+        pauseBtn.textContent = 'Pause';
+        playBeep(240, 0.25, 'sawtooth', 80);
+
+        const isNewBest = score > bestScore;
+        if (isNewBest) {
+          bestScore = score;
+          localStorage.setItem(STORE_KEY, String(bestScore));
+          updateHud();
+        }
+        overlayTitle.textContent = isNewBest && score > 0 ? 'New High Score!' : 'Game Over';
+        overlayMsg.textContent = `You scored ${score} pts (Length ${snake.length}). Ready for another run?`;
+        startBtn.textContent = 'Play Again';
+        overlay.classList.remove('hidden');
+      };
+
+      const step = () => {
+        if (!running || paused) return;
+
+        if (dirQueue.length > 0) {
+          const candidate = dirQueue.shift();
+          if (candidate.x !== -dir.x || candidate.y !== -dir.y) {
+            dir = candidate;
+          }
+        } else {
+          dir = nextDir;
+        }
+
+        let headX = snake[0].x + dir.x;
+        let headY = snake[0].y + dir.y;
+
+        if (wrapWalls) {
+          headX = (headX + GRID) % GRID;
+          headY = (headY + GRID) % GRID;
+        } else if (headX < 0 || headX >= GRID || headY < 0 || headY >= GRID) {
+          gameOver();
+          return;
+        }
+
+        // Check self-collision (allow tail tip since it moves unless eating)
+        const willEatFood = headX === food.x && headY === food.y;
+        const willEatBonus = bonus && headX === bonus.x && headY === bonus.y;
+        const bodyToCheck = willEatFood || willEatBonus ? snake : snake.slice(0, -1);
+        if (bodyToCheck.some((seg) => seg.x === headX && seg.y === headY)) {
+          gameOver();
+          return;
+        }
+
+        snake.unshift({ x: headX, y: headY });
+
+        if (willEatFood) {
+          score += 10;
+          level = 1 + Math.floor(score / 60);
+          spawnParticles(food.x, food.y, '#10b981', 12);
+          playBeep(520, 0.08, 'triangle', 760);
+          food = randomFreeCell();
+
+          // Chance to spawn golden meteor bonus
+          if (!bonus && score >= 30 && Math.random() < 0.35) {
+            const spot = randomFreeCell();
+            bonus = { x: spot.x, y: spot.y, ticksLeft: 32, maxTicks: 32 };
+          }
+          if (score > bestScore) {
+            bestScore = score;
+            localStorage.setItem(STORE_KEY, String(bestScore));
+          }
+          updateHud();
+        } else if (willEatBonus) {
+          score += 30;
+          level = 1 + Math.floor(score / 60);
+          spawnParticles(bonus.x, bonus.y, '#f59e0b', 20);
+          playBeep(660, 0.12, 'triangle', 980);
+          bonus = null;
+          if (score > bestScore) {
+            bestScore = score;
+            localStorage.setItem(STORE_KEY, String(bestScore));
+          }
+          updateHud();
+        } else {
+          snake.pop();
+        }
+
+        if (bonus) {
+          bonus.ticksLeft -= 1;
+          if (bonus.ticksLeft <= 0) bonus = null;
+        }
+      };
+
+      const queueDirection = (name) => {
+        const map = {
+          up: { x: 0, y: -1 },
+          down: { x: 0, y: 1 },
+          left: { x: -1, y: 0 },
+          right: { x: 1, y: 0 }
+        };
+        const d = map[name];
+        if (!d) return;
+        const ref = dirQueue.length ? dirQueue[dirQueue.length - 1] : dir;
+        if (d.x === ref.x && d.y === ref.y) return;
+        if (d.x === -ref.x && d.y === -ref.y) return;
+        if (dirQueue.length < 2) dirQueue.push(d);
+        nextDir = d;
+      };
+
+      const togglePause = () => {
+        if (!running) return;
+        paused = !paused;
+        pauseBtn.textContent = paused ? 'Resume' : 'Pause';
+        if (paused) {
+          clearTimeout(loopTimer);
+          overlayTitle.textContent = 'Paused';
+          overlayMsg.textContent = 'Take a breather! Tap Resume or press P / Space to continue.';
+          startBtn.textContent = 'Resume';
+          overlay.classList.remove('hidden');
+        } else {
+          overlay.classList.add('hidden');
+          scheduleNextTick();
+        }
+      };
+
+      const startGame = () => {
+        if (running && paused) {
+          togglePause();
+          return;
+        }
+        resetGame();
+        running = true;
+        paused = false;
+        pauseBtn.disabled = false;
+        pauseBtn.textContent = 'Pause';
+        overlay.classList.add('hidden');
+        playBeep(440, 0.09, 'triangle', 660);
+        scheduleNextTick();
+      };
+
+      const roundRect = (x, y, w, h, r) => {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      };
+
+      const draw = (time) => {
+        // Space background
+        const bgGrad = ctx.createRadialGradient(300, 300, 40, 300, 300, 440);
+        bgGrad.addColorStop(0, '#122033');
+        bgGrad.addColorStop(1, '#08101c');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Subtle stars
+        for (const s of stars) {
+          const twinkle = s.a + Math.sin(time * 0.002 + s.x) * 0.14;
+          ctx.fillStyle = `rgba(226, 232, 240, ${Math.max(0.1, twinkle)})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Faint grid
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
+        ctx.lineWidth = 1;
+        for (let i = 1; i < GRID; i++) {
+          ctx.beginPath();
+          ctx.moveTo(i * TILE, 0);
+          ctx.lineTo(i * TILE, canvas.height);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(0, i * TILE);
+          ctx.lineTo(canvas.width, i * TILE);
+          ctx.stroke();
+        }
+
+        // Food orb
+        if (food) {
+          const fx = food.x * TILE + TILE / 2;
+          const fy = food.y * TILE + TILE / 2;
+          const pulse = 1 + Math.sin(time * 0.008) * 0.12;
+          const glow = ctx.createRadialGradient(fx, fy, 2, fx, fy, TILE * 0.72 * pulse);
+          glow.addColorStop(0, 'rgba(16, 185, 129, 0.75)');
+          glow.addColorStop(1, 'rgba(16, 185, 129, 0)');
+          ctx.fillStyle = glow;
+          ctx.beginPath();
+          ctx.arc(fx, fy, TILE * 0.72 * pulse, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#34d399';
+          ctx.beginPath();
+          ctx.arc(fx, fy, TILE * 0.34 * pulse, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#ecfdf5';
+          ctx.beginPath();
+          ctx.arc(fx - 3, fy - 3, 3.2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Golden bonus star
+        if (bonus) {
+          const bx = bonus.x * TILE + TILE / 2;
+          const by = bonus.y * TILE + TILE / 2;
+          const ratio = bonus.ticksLeft / bonus.maxTicks;
+          ctx.strokeStyle = 'rgba(251, 191, 36, 0.7)';
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.arc(bx, by, TILE * 0.45, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * ratio);
+          ctx.stroke();
+
+          ctx.save();
+          ctx.translate(bx, by);
+          ctx.rotate(time * 0.004);
+          ctx.fillStyle = '#fbbf24';
+          ctx.beginPath();
+          for (let i = 0; i < 5; i++) {
+            const outer = (i * 2 * Math.PI) / 5 - Math.PI / 2;
+            const inner = outer + Math.PI / 5;
+            const ro = TILE * 0.34;
+            const ri = TILE * 0.16;
+            if (i === 0) ctx.moveTo(Math.cos(outer) * ro, Math.sin(outer) * ro);
+            else ctx.lineTo(Math.cos(outer) * ro, Math.sin(outer) * ro);
+            ctx.lineTo(Math.cos(inner) * ri, Math.sin(inner) * ri);
+          }
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Snake segments
+        for (let i = snake.length - 1; i >= 0; i--) {
+          const seg = snake[i];
+          const t = i / Math.max(1, snake.length);
+          const pad = i === 0 ? 1.5 : 3;
+          const sx = seg.x * TILE + pad;
+          const sy = seg.y * TILE + pad;
+          const size = TILE - pad * 2;
+          const hue = 152 + t * 48;
+          ctx.fillStyle = i === 0 ? '#34d399' : `hsl(${hue}, 78%, ${Math.max(36, 56 - t * 18)}%)`;
+          roundRect(sx, sy, size, size, i === 0 ? 9 : 7);
+          ctx.fill();
+
+          if (i === 0) {
+            // Expressive eyes oriented to movement direction
+            const cx = seg.x * TILE + TILE / 2;
+            const cy = seg.y * TILE + TILE / 2;
+            const exOff = dir.x * 5;
+            const eyOff = dir.y * 5;
+            const px = -dir.y * 5.2;
+            const py = dir.x * 5.2;
+            ctx.fillStyle = '#0f172a';
+            ctx.beginPath();
+            ctx.arc(cx + exOff + px, cy + eyOff + py, 2.7, 0, Math.PI * 2);
+            ctx.arc(cx + exOff - px, cy + eyOff - py, 2.7, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#f8fafc';
+            ctx.beginPath();
+            ctx.arc(cx + exOff + px - 0.8, cy + eyOff + py - 0.8, 1, 0, Math.PI * 2);
+            ctx.arc(cx + exOff - px - 0.8, cy + eyOff - py - 0.8, 1, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        // Particles
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.life -= 0.04;
+          if (p.life <= 0) {
+            particles.splice(i, 1);
+            continue;
+          }
+          ctx.globalAlpha = p.life;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r * p.life, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.globalAlpha = 1;
+        }
+
+        animFrame = requestAnimationFrame(draw);
+      };
+
+      // Controls
+      document.addEventListener('keydown', (e) => {
+        const key = e.key.toLowerCase();
+        if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(key)) {
+          e.preventDefault();
+        }
+        if (key === 'arrowup' || key === 'w') queueDirection('up');
+        else if (key === 'arrowdown' || key === 's') queueDirection('down');
+        else if (key === 'arrowleft' || key === 'a') queueDirection('left');
+        else if (key === 'arrowright' || key === 'd') queueDirection('right');
+        else if (key === 'p' || (key === ' ' && running)) togglePause();
+        else if ((key === 'enter' || key === ' ') && !running) startGame();
+      });
+
+      document.querySelectorAll('.dpad-btn').forEach((btn) => {
+        const handle = (e) => {
+          e.preventDefault();
+          queueDirection(btn.getAttribute('data-dir'));
+          playBeep(360, 0.03, 'sine');
+        };
+        btn.addEventListener('pointerdown', handle);
+      });
+
+      // Swipe support on canvas
+      let touchStart = null;
+      canvas.addEventListener('touchstart', (e) => {
+        if (!e.touches.length) return;
+        touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+      }, { passive: true });
+      canvas.addEventListener('touchmove', (e) => {
+        if (!touchStart || !e.touches.length) return;
+        const dx = e.touches[0].clientX - touchStart.x;
+        const dy = e.touches[0].clientY - touchStart.y;
+        if (Math.hypot(dx, dy) < 24) return;
+        if (Math.abs(dx) > Math.abs(dy)) queueDirection(dx > 0 ? 'right' : 'left');
+        else queueDirection(dy > 0 ? 'down' : 'up');
+        touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+      }, { passive: true });
+      canvas.addEventListener('touchend', () => { touchStart = null; });
+
+      startBtn.addEventListener('click', startGame);
+      pauseBtn.addEventListener('click', togglePause);
+      wallModeBtn.addEventListener('click', () => {
+        wrapWalls = !wrapWalls;
+        wallModeBtn.textContent = wrapWalls ? 'Walls: Wrap' : 'Walls: Solid';
+        wallModeBtn.classList.toggle('active', wrapWalls);
+        wallModeBtn.setAttribute('aria-pressed', wrapWalls ? 'true' : 'false');
+        playBeep(wrapWalls ? 540 : 390, 0.05, 'triangle');
+      });
+
+      resetGame();
+      animFrame = requestAnimationFrame(draw);
+
+      window.addEventListener('beforeunload', () => {
+        clearTimeout(loopTimer);
+        cancelAnimationFrame(animFrame);
+      });
+    });
+  </script>
+  <script src="fun.js"></script>
+</body>
+</html>
