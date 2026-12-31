@@ -1061,8 +1061,20 @@
       fadeElements.forEach((el) => el.classList.add('visible'));
     }, 60);
 
-    // 16. GitHub Feedback Button & Modal (links to KLPOWERX/Website-Personal/issues)
+    // 16. Feedback Button & Modal (GitHub Issues + Google Form)
     const REPO_ISSUES = 'https://github.com/KLPOWERX/Website-Personal/issues';
+    // Paste your real Google Form link below (e.g. https://forms.gle/... or https://docs.google.com/forms/d/e/.../viewform)
+    const GOOGLE_FORM_URL = 'https://forms.gle/Eww6Rc731yq4v1ex7';
+    const FEEDBACK_EMAIL = 'syahmihakimi1503@gmail.com';
+    const isValidGoogleForm = /^https:\/\/(docs\.google\.com\/forms\/|forms\.gle\/)/i.test(GOOGLE_FORM_URL.trim());
+    const embedGoogleFormUrl = (() => {
+      const trimmed = GOOGLE_FORM_URL.trim();
+      if (/^https:\/\/docs\.google\.com\/forms\/.*\/viewform/i.test(trimmed)) {
+        return trimmed.includes('?') ? `${trimmed}&embedded=true` : `${trimmed}?embedded=true`;
+      }
+      return '';
+    })();
+
     if (!document.getElementById('fb-backdrop')) {
       const fab = document.createElement('button');
       fab.type = 'button';
@@ -1070,6 +1082,28 @@
       fab.setAttribute('aria-label', 'Open feedback form');
       fab.innerHTML =
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Feedback</span>';
+
+      const googleFormPanelHtml = isValidGoogleForm
+        ? `
+          ${embedGoogleFormUrl ? `<iframe class="fb-gform-frame" src="${embedGoogleFormUrl}" title="Google Form Feedback" loading="lazy">Loading form&hellip;</iframe>` : ''}
+          <div class="fb-gform-card">
+            <h3>Submit via Google Form</h3>
+            <p>No GitHub account needed! Send your feedback, rating, or game suggestions straight to my Google Form.</p>
+            <div class="fb-gform-actions">
+              <a href="${GOOGLE_FORM_URL.trim()}" class="std-btn" id="fb-gform-link" target="_blank" rel="noopener noreferrer">Open Google Form &rarr;</a>
+            </div>
+          </div>
+        `
+        : `
+          <div class="fb-gform-card">
+            <h3>Google Form Link Not Added Yet</h3>
+            <p>Paste your Google Form URL into <strong>GOOGLE_FORM_URL</strong> in <code>fun.js</code> to activate it here. In the meantime, you can send feedback via GitHub or email.</p>
+            <div class="fb-gform-actions">
+              <button type="button" class="std-btn-outline" id="fb-switch-gh">Use GitHub Instead</button>
+              <a href="mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent('Website Feedback')}" class="std-btn">Email Me &rarr;</a>
+            </div>
+          </div>
+        `;
 
       const backdrop = document.createElement('div');
       backdrop.id = 'fb-backdrop';
@@ -1083,33 +1117,51 @@
           <div class="fb-modal-head">
             <div>
               <h2 id="fb-modal-title">Send Feedback</h2>
-              <p>Posts directly as a GitHub comment on KLPOWERX/Website-Personal.</p>
+              <p>Choose GitHub Issues or Google Form.</p>
             </div>
             <button type="button" class="fb-close" id="fb-close" aria-label="Close feedback modal">&times;</button>
           </div>
-          <div class="fb-cats" role="group" aria-label="Feedback category">
-            <button type="button" class="fb-cat active" data-fb-cat="Idea">Idea</button>
-            <button type="button" class="fb-cat" data-fb-cat="Bug">Bug</button>
-            <button type="button" class="fb-cat" data-fb-cat="Compliment">Compliment</button>
-            <button type="button" class="fb-cat" data-fb-cat="Game">Game</button>
+          <div class="fb-tabs" role="tablist" aria-label="Feedback destination">
+            <button type="button" class="fb-tab active" id="fb-tab-github" role="tab" aria-selected="true" aria-controls="fb-pane-github" data-fb-tab="github">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .3.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </button>
+            <button type="button" class="fb-tab" id="fb-tab-gform" role="tab" aria-selected="false" aria-controls="fb-pane-gform" data-fb-tab="gform">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              <span>Google Form</span>
+            </button>
           </div>
-          <div class="fb-field">
-            <label for="fb-name">Your name (optional)</label>
-            <input id="fb-name" type="text" placeholder="e.g. Rayyan or Anonymous">
+          <div id="fb-pane-github" class="fb-pane" role="tabpanel" aria-labelledby="fb-tab-github">
+            <div class="fb-cats" role="group" aria-label="Feedback category">
+              <button type="button" class="fb-cat active" data-fb-cat="Idea">Idea</button>
+              <button type="button" class="fb-cat" data-fb-cat="Bug">Bug</button>
+              <button type="button" class="fb-cat" data-fb-cat="Compliment">Compliment</button>
+              <button type="button" class="fb-cat" data-fb-cat="Game">Game</button>
+            </div>
+            <div class="fb-field">
+              <label for="fb-name">Your name (optional)</label>
+              <input id="fb-name" type="text" placeholder="e.g. Rayyan or Anonymous">
+            </div>
+            <div class="fb-field">
+              <label for="fb-title">Short title</label>
+              <input id="fb-title" type="text" placeholder="Quick summary of your feedback">
+            </div>
+            <div class="fb-field">
+              <label for="fb-comment">Comment</label>
+              <textarea id="fb-comment" placeholder="Share your thoughts, bug details, or game ideas..."></textarea>
+            </div>
+            <div class="fb-actions">
+              <a href="${REPO_ISSUES}" class="fb-view-link" target="_blank" rel="noopener noreferrer">View all comments &rarr;</a>
+              <a id="fb-submit-link" href="${REPO_ISSUES}/new" class="std-btn" target="_blank" rel="noopener noreferrer">Post on GitHub &rarr;</a>
+            </div>
+            <div class="fb-alt-row">
+              <span>No GitHub account?</span>
+              <button type="button" class="fb-view-link" id="fb-switch-gform">Use Google Form instead &rarr;</button>
+            </div>
           </div>
-          <div class="fb-field">
-            <label for="fb-title">Short title</label>
-            <input id="fb-title" type="text" placeholder="Quick summary of your feedback">
+          <div id="fb-pane-gform" class="fb-pane" role="tabpanel" aria-labelledby="fb-tab-gform" hidden>
+            ${googleFormPanelHtml}
           </div>
-          <div class="fb-field">
-            <label for="fb-comment">Comment</label>
-            <textarea id="fb-comment" placeholder="Share your thoughts, bug details, or game ideas..."></textarea>
-          </div>
-          <div class="fb-actions">
-            <a href="${REPO_ISSUES}" class="fb-view-link" target="_blank" rel="noopener noreferrer">View all comments &rarr;</a>
-            <a id="fb-submit-link" href="${REPO_ISSUES}/new" class="std-btn" target="_blank" rel="noopener noreferrer">Post on GitHub &rarr;</a>
-          </div>
-          <p class="fb-note">Clicking &ldquo;Post on GitHub&rdquo; opens a pre-filled issue on GitHub so you can review and submit it.</p>
         </div>
       `;
 
@@ -1122,6 +1174,21 @@
       const commentInput = document.getElementById('fb-comment');
       const submitLink = document.getElementById('fb-submit-link');
       const closeBtn = document.getElementById('fb-close');
+      const tabBtns = backdrop.querySelectorAll('.fb-tab');
+      const paneGithub = document.getElementById('fb-pane-github');
+      const paneGform = document.getElementById('fb-pane-gform');
+
+      const setFbTab = (tab) => {
+        const isGh = tab === 'github';
+        tabBtns.forEach((b) => {
+          const active = b.getAttribute('data-fb-tab') === tab;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        paneGithub.hidden = !isGh;
+        paneGform.hidden = isGh;
+        playTone(isGh ? 520 : 600, 0.05, 'triangle');
+      };
 
       const updateIssueUrl = () => {
         const rawTitle = (titleInput.value || '').trim() || 'Website feedback';
@@ -1142,7 +1209,7 @@
         updateIssueUrl();
         backdrop.classList.add('open');
         backdrop.setAttribute('aria-hidden', 'false');
-        titleInput.focus();
+        if (!paneGithub.hidden) titleInput.focus();
         playTone(540, 0.06, 'sine');
       };
 
@@ -1158,6 +1225,22 @@
           openFb();
         });
       });
+
+      tabBtns.forEach((b) => {
+        b.addEventListener('click', () => setFbTab(b.getAttribute('data-fb-tab')));
+      });
+      const switchGform = document.getElementById('fb-switch-gform');
+      if (switchGform) switchGform.addEventListener('click', () => setFbTab('gform'));
+      const switchGh = document.getElementById('fb-switch-gh');
+      if (switchGh) switchGh.addEventListener('click', () => setFbTab('github'));
+
+      const gformLink = document.getElementById('fb-gform-link');
+      if (gformLink) {
+        gformLink.addEventListener('click', () => {
+          showToast('Opening Google Form');
+          setTimeout(closeFb, 200);
+        });
+      }
 
       closeBtn.addEventListener('click', closeFb);
       backdrop.addEventListener('click', (e) => {
