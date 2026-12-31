@@ -1062,7 +1062,7 @@
     }, 60);
 
     // 16. Feedback Button & Modal (GitHub Issues + Google Form)
-    const REPO_ISSUES = 'https://github.com/KLPOWERX/Website-Personal/issues';
+    const REPO_ISSUES = 'https://github.com/KLPOWERX/Website-Personal-New/issues';
     // Paste your real Google Form link below (e.g. https://forms.gle/... or https://docs.google.com/forms/d/e/.../viewform)
     const GOOGLE_FORM_URL = 'https://forms.gle/Eww6Rc731yq4v1ex7';
     const FEEDBACK_EMAIL = 'syahmihakimi1503@gmail.com';
