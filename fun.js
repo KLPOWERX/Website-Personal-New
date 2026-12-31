@@ -1,4 +1,8 @@
 (() => {
+  const FUN_BASE = (() => {
+    const s = document.currentScript;
+    return s && s.src ? s.src.replace(/fun\.js(\?.*)?$/i, '') : '';
+  })();
   const GAMES = [
     {
       id: 'mario',
@@ -1064,7 +1068,7 @@
     // 16. Feedback Button & Modal (GitHub Issues + Google Form)
     const REPO_ISSUES = 'https://github.com/KLPOWERX/Website-Personal-New/issues';
     // Paste your real Google Form link below (e.g. https://forms.gle/... or https://docs.google.com/forms/d/e/.../viewform)
-    const GOOGLE_FORM_URL = 'https://forms.gle/Eww6Rc731yq4v1ex7';
+    const GOOGLE_FORM_URL = 'https://forms.gle/bmHY9capkSYcMziC7';
     const FEEDBACK_EMAIL = 'syahmihakimi1503@gmail.com';
     const isValidGoogleForm = /^https:\/\/(docs\.google\.com\/forms\/|forms\.gle\/)/i.test(GOOGLE_FORM_URL.trim());
     const embedGoogleFormUrl = (() => {
@@ -1271,5 +1275,508 @@
 
       updateIssueUrl();
     }
+
+    // 17. Floating Bottom-Right Listening to Music Playlist Widget
+    const PLAYLIST = [
+      {
+        num: '01',
+        title: 'Golden Hour',
+        artist: 'JVKE',
+        src: `${FUN_BASE}music/golden-hour.mp3`,
+        fileLabel: 'music/golden-hour.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '02',
+        title: 'Stop The Wedding',
+        artist: 'ASHE',
+        src: `${FUN_BASE}music/stop-the-wedding.mp3`,
+        fileLabel: 'music/stop-the-wedding.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '03',
+        title: 'putih-putih',
+        artist: 'ST-12',
+        src: `${FUN_BASE}music/putih-putih.mp3`,
+        fileLabel: 'music/putih-putih.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '04',
+        title: 'Tomboy',
+        artist: 'I-dle',
+        src: `${FUN_BASE}music/tomboy.mp3`,
+        fileLabel: 'music/tomboy.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '05',
+        title: 'Die With A Smile',
+        artist: 'Lady Gaga & Bruno Mars',
+        src: `${FUN_BASE}music/die-with-a-smile.mp3`,
+        fileLabel: 'music/die-with-a-smile.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '06',
+        title: 'Memori Tercipta ',
+        artist: 'Shila Amzah',
+        src: `${FUN_BASE}music/memori-tercipta.mp3`,
+        fileLabel: 'music/memori-tercipta.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '07',
+        title: 'What is love?',
+        artist: 'TWICE',
+        src: `${FUN_BASE}music/what-is-love.mp3`,
+        fileLabel: 'music/what-is-love.mp3',
+        ytUrl: 'https://youtube.com'
+      },
+      {
+        num: '08',
+        title: 'Low Cortisol',
+        artist: 'Agnes Tycon',
+        src: `${FUN_BASE}music/low-cortisol.mp3`,
+        fileLabel: 'music/low-cortisol.mp3',
+        ytUrl: 'https://youtube.com'
+      }
+    ];
+
+    if (!document.getElementById('music-widget-styles')) {
+      const mStyle = document.createElement('style');
+      mStyle.id = 'music-widget-styles';
+      mStyle.textContent = `
+        .music-widget {
+          position: fixed;
+          bottom: 24px;
+          right: 24px;
+          left: auto;
+          z-index: 1500;
+          font-family: Georgia, 'Times New Roman', serif;
+        }
+        .music-fab {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+          background-color: #ebe3d5;
+          border: 1.5px solid #c9bea9;
+          border-radius: 18px;
+          padding: 12px 18px;
+          cursor: pointer;
+          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+          transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .music-fab:hover {
+          transform: translateY(-3px);
+        }
+        .music-widget.open .music-fab {
+          display: none;
+        }
+        .music-panel {
+          display: none;
+          width: 350px;
+          max-height: 78vh;
+          overflow-y: auto;
+          background-color: #ebe3d5;
+          border: 1.5px solid #c9bea9;
+          border-radius: 18px;
+          padding: 18px 20px;
+          box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+        }
+        .music-widget.open .music-panel {
+          display: block;
+        }
+        @keyframes noteIdleFloat {
+          0%, 100% { transform: translateY(0) rotate(-6deg); }
+          50% { transform: translateY(-4px) rotate(6deg); }
+        }
+        @keyframes noteDanceBeat {
+          0%, 100% { transform: translateY(0) scale(1) rotate(-12deg); }
+          25% { transform: translateY(-6px) scale(1.16) rotate(10deg); }
+          50% { transform: translateY(0) scale(0.95) rotate(-8deg); }
+          75% { transform: translateY(-5px) scale(1.14) rotate(12deg); }
+        }
+        @keyframes miniNoteRise {
+          0% { opacity: 1; transform: translate(0, 0) scale(0.85); }
+          100% { opacity: 0; transform: translate(var(--dx, 14px), -38px) scale(1.3); }
+        }
+        .music-vinyl {
+          position: relative;
+          width: 44px;
+          height: 44px;
+          border-radius: 14px;
+          background: linear-gradient(135deg, #009c49, #10b981);
+          color: #ffffff;
+          font-size: 24px;
+          font-weight: bold;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+          box-shadow: 0 4px 12px rgba(0, 156, 73, 0.35);
+          animation: noteIdleFloat 2.4s ease-in-out infinite;
+        }
+        .music-vinyl-lg {
+          width: 50px;
+          height: 50px;
+          font-size: 27px;
+        }
+        .music-widget.is-playing .music-vinyl {
+          animation: noteDanceBeat 0.75s ease-in-out infinite;
+          background: linear-gradient(135deg, #009c49, #34d399);
+          box-shadow: 0 0 16px rgba(52, 211, 153, 0.65);
+        }
+
+        /* Sync Main Music Badge with Active Page Theme Vibe */
+        body[data-vibe="coral"] .music-vinyl {
+          background: linear-gradient(135deg, #e11d48, #fb7185);
+          box-shadow: 0 4px 12px rgba(225, 29, 72, 0.35);
+        }
+        body[data-vibe="cobalt"] .music-vinyl {
+          background: linear-gradient(135deg, #2563eb, #38bdf8);
+          box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+        }
+        body[data-vibe="berry"] .music-vinyl {
+          background: linear-gradient(135deg, #9333ea, #c084fc);
+          box-shadow: 0 4px 12px rgba(147, 51, 234, 0.35);
+        }
+
+        .mini-floating-note {
+          position: absolute;
+          top: 4px;
+          left: 50%;
+          font-size: 15px;
+          font-weight: bold;
+          pointer-events: none;
+          animation: miniNoteRise 1.2s ease-out forwards;
+        }
+        .music-fab-copy {
+          text-align: left;
+        }
+        .music-fab-title, .music-panel-title {
+          display: block;
+          font-size: 19px;
+          font-weight: 400;
+          color: #1c1917;
+          margin: 0;
+        }
+        .music-fab-sub, .music-panel-sub {
+          display: block;
+          font-family: 'Segoe UI', sans-serif;
+          font-size: 10px;
+          letter-spacing: 1.4px;
+          text-transform: uppercase;
+          color: #78716c;
+          margin: 3px 0 0;
+        }
+        .music-panel-head {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding-bottom: 12px;
+          border-bottom: 1px solid #c9bea9;
+          margin-bottom: 12px;
+        }
+        .music-panel-title-wrap {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+        }
+        .music-close {
+          background: none;
+          border: none;
+          font-size: 24px;
+          color: #78716c;
+          cursor: pointer;
+          line-height: 1;
+        }
+        .music-playlist-heading {
+          font-style: italic;
+          font-size: 16px;
+          color: #1c1917;
+          margin: 0 0 10px;
+        }
+        .music-track {
+          background-color: #f3ede2;
+          border: 1px solid #d6cbb8;
+          border-radius: 12px;
+          padding: 10px 12px;
+          margin-bottom: 10px;
+        }
+        .music-track.is-playing {
+          border-color: #009c49;
+        }
+        .music-track-title {
+          font-size: 13.5px;
+          color: #1c1917;
+          margin: 0 0 6px;
+        }
+        .music-audio {
+          width: 100%;
+          height: 32px;
+        }
+        .music-track-hint {
+          display: none;
+          justify-content: space-between;
+          align-items: center;
+          font-family: 'Segoe UI', sans-serif;
+          font-size: 11px;
+          color: #78716c;
+          margin: 6px 0 0;
+        }
+        .music-track.is-missing .music-track-hint {
+          display: flex;
+        }
+        .music-yt-link {
+          color: #009c49;
+          font-weight: 600;
+          text-decoration: none;
+        }
+
+        /* Dark Mode Support */
+        body.dark-mode .music-fab,
+        body.dark-mode .music-panel {
+          background-color: #1e293b;
+          border-color: #334155;
+        }
+        body.dark-mode .music-fab-title,
+        body.dark-mode .music-panel-title,
+        body.dark-mode .music-playlist-heading,
+        body.dark-mode .music-track-title {
+          color: #f1f5f9;
+        }
+        body.dark-mode .music-fab-sub,
+        body.dark-mode .music-panel-sub,
+        body.dark-mode .music-close,
+        body.dark-mode .music-track-hint {
+          color: #94a3b8;
+        }
+        body.dark-mode .music-panel-head {
+          border-bottom-color: #334155;
+        }
+        body.dark-mode .music-track {
+          background-color: #0f172a;
+          border-color: #334155;
+        }
+
+        @media (max-width: 480px) {
+          .music-widget {
+            right: 12px;
+            left: 12px;
+          }
+          .music-panel {
+            width: auto;
+          }
+        }
+      `;
+      document.head.appendChild(mStyle);
+    }
+
+    if (!document.getElementById('music-widget')) {
+      const widget = document.createElement('aside');
+      widget.id = 'music-widget';
+      widget.className = 'music-widget';
+      widget.setAttribute('aria-label', 'Music playlist');
+
+      const tracksHtml = PLAYLIST.map(
+        (t, idx) => `
+          <div class="music-track" data-track-idx="${idx}">
+            <p class="music-track-title">${t.num}. ${t.title} ( ${t.artist} )</p>
+            <audio class="music-audio" controls preload="metadata" data-track-idx="${idx}">
+              <source src="${t.src}" type="audio/mpeg">
+              Your browser does not support audio playback.
+            </audio>
+            <p class="music-track-hint">
+              <span>Add MP3: <code>${t.fileLabel}</code></span>
+              <a class="music-yt-link" href="${t.ytUrl}" target="_blank" rel="noopener noreferrer">YouTube &rarr;</a>
+            </p>
+          </div>
+        `
+      ).join('');
+
+      widget.innerHTML = `
+        <div class="music-panel" id="music-panel" role="region" aria-label="My Favourite Playlist" aria-hidden="true">
+          <div class="music-panel-head">
+            <div class="music-panel-title-wrap">
+              <div class="music-vinyl music-vinyl-lg" aria-hidden="true">♫</div>
+              <div>
+                <h2 class="music-panel-title">Listening to Music</h2>
+                <p class="music-panel-sub">✧ Click to discover ✧</p>
+              </div>
+            </div>
+            <button type="button" class="music-close" id="music-close" aria-label="Minimize music player">&times;</button>
+          </div>
+          <p class="music-playlist-heading">My Favourite Playlist</p>
+          <div class="music-track-list">${tracksHtml}</div>
+        </div>
+        <button type="button" class="music-fab" id="music-fab" aria-expanded="false" aria-controls="music-panel">
+          <span class="music-vinyl" aria-hidden="true">♫</span>
+          <span class="music-fab-copy">
+            <span class="music-fab-title">Listening to Music</span>
+            <span class="music-fab-sub">✧ Click to discover ✧</span>
+          </span>
+        </button>
+      `;
+
+      document.body.appendChild(widget);
+
+      const fabBtn = document.getElementById('music-fab');
+      const closeMusicBtn = document.getElementById('music-close');
+      const musicPanel = document.getElementById('music-panel');
+      const audioEls = Array.from(widget.querySelectorAll('.music-audio'));
+      const STORAGE_KEY = 'cosmicMusicPlayerState';
+
+      const saveMusicState = () => {
+        const activeIdx = audioEls.findIndex((a) => !a.paused && !a.ended);
+        let savedTrack = activeIdx;
+        let savedTime = 0;
+
+        if (activeIdx !== -1) {
+          savedTime = audioEls[activeIdx].currentTime || 0;
+        } else {
+          const pausedIdx = audioEls.findIndex((a) => a.currentTime > 0);
+          if (pausedIdx !== -1) {
+            savedTrack = pausedIdx;
+            savedTime = audioEls[pausedIdx].currentTime;
+          }
+        }
+
+        sessionStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            isOpen: widget.classList.contains('open'),
+            trackIdx: savedTrack,
+            currentTime: savedTime,
+            isPlaying: activeIdx !== -1
+          })
+        );
+      };
+
+      const setMusicOpen = (isOpen) => {
+        widget.classList.toggle('open', isOpen);
+        fabBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        musicPanel.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+        if (isOpen && typeof playTone === 'function') playTone(560, 0.05, 'sine');
+        saveMusicState();
+      };
+
+      const syncPlayingState = () => {
+        const anyPlaying = audioEls.some((a) => !a.paused && !a.ended);
+        widget.classList.toggle('is-playing', anyPlaying);
+      };
+
+      // Spawn colorful glowing mini music notes while playing
+      const noteColors = ['#34d399', '#fbbf24', '#f472b6', '#38bdf8', '#c084fc', '#fb7185'];
+
+      setInterval(() => {
+        if (!widget.classList.contains('is-playing')) return;
+        const activeIcon = widget.classList.contains('open')
+          ? widget.querySelector('.music-vinyl-lg')
+          : widget.querySelector('.music-fab .music-vinyl');
+        if (!activeIcon) return;
+
+        const note = document.createElement('span');
+        const randomColor = noteColors[Math.floor(Math.random() * noteColors.length)];
+        note.className = 'mini-floating-note';
+        note.textContent = Math.random() > 0.5 ? '♪' : '♫';
+        note.style.color = randomColor;
+        note.style.textShadow = `0 0 8px ${randomColor}`;
+        note.style.setProperty('--dx', `${(Math.random() - 0.5) * 42}px`);
+        activeIcon.appendChild(note);
+        setTimeout(() => note.remove(), 1200);
+      }, 480);
+
+      fabBtn.addEventListener('click', () => {
+        setMusicOpen(!widget.classList.contains('open'));
+      });
+      closeMusicBtn.addEventListener('click', () => setMusicOpen(false));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && widget.classList.contains('open')) setMusicOpen(false);
+      });
+
+      audioEls.forEach((audio, idx) => {
+        const card = widget.querySelector(`.music-track[data-track-idx="${idx}"]`);
+        const srcEl = audio.querySelector('source');
+
+        const markMissing = () => {
+          if (card) card.classList.add('is-missing');
+        };
+        if (srcEl) srcEl.addEventListener('error', markMissing);
+        audio.addEventListener('error', markMissing);
+        audio.addEventListener('loadedmetadata', () => {
+          if (card) card.classList.remove('is-missing');
+        });
+
+        audio.addEventListener('play', () => {
+          audioEls.forEach((other) => {
+            if (other !== audio && !other.paused) other.pause();
+          });
+          widget.querySelectorAll('.music-track').forEach((el) => el.classList.remove('is-playing'));
+          if (card) card.classList.add('is-playing');
+          syncPlayingState();
+          saveMusicState();
+        });
+
+        audio.addEventListener('pause', () => {
+          if (card) card.classList.remove('is-playing');
+          syncPlayingState();
+          saveMusicState();
+        });
+
+        audio.addEventListener('timeupdate', () => {
+          if (!audio.paused) saveMusicState();
+        });
+
+        audio.addEventListener('ended', () => {
+          if (card) card.classList.remove('is-playing');
+          const nextAudio = audioEls[idx + 1];
+          if (nextAudio) {
+            nextAudio.play();
+          } else {
+            syncPlayingState();
+            saveMusicState();
+          }
+        });
+      });
+
+      window.addEventListener('beforeunload', saveMusicState);
+
+      try {
+        const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY));
+        if (saved) {
+          if (saved.isOpen) setMusicOpen(true);
+
+          if (saved.trackIdx !== null && saved.trackIdx >= 0 && audioEls[saved.trackIdx]) {
+            const targetAudio = audioEls[saved.trackIdx];
+            const targetCard = widget.querySelector(`.music-track[data-track-idx="${saved.trackIdx}"]`);
+            if (targetCard) targetCard.classList.add('is-playing');
+
+            const resumePlayback = () => {
+              if (saved.currentTime > 0 && isFinite(targetAudio.duration)) {
+                targetAudio.currentTime = Math.min(saved.currentTime, targetAudio.duration - 0.2);
+              }
+              if (saved.isPlaying) {
+                targetAudio.play().catch(() => {
+                  const unlockPlay = () => {
+                    targetAudio.play();
+                    document.removeEventListener('click', unlockPlay);
+                  };
+                  document.addEventListener('click', unlockPlay, { once: true });
+                });
+              }
+            };
+
+            if (targetAudio.readyState >= 1) {
+              resumePlayback();
+            } else {
+              targetAudio.addEventListener('loadedmetadata', resumePlayback, { once: true });
+            }
+          }
+        }
+      } catch (e) {}
+    }
+
   });
 })();
